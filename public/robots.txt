@@ -32,6 +32,7 @@ Allow: /
 # Regra geral
 User-agent: *
 Allow: /
+Disallow: /proposta/
 
 Sitemap: https://www.offdata.digital/sitemap.xml
 Sitemap: https://www.offdata.digital/blog/sitemap-index.xml

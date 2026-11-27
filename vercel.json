@@ -93,9 +93,35 @@
           "value": "noindex, nofollow, noarchive"
         }
       ]
+    },
+    {
+      "source": "/proposta/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
+    },
+    {
+      "source": "/proposta/recanto-aroeira-k7m2",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive"
+        }
+      ]
     }
   ],
   "rewrites": [
+    {
+      "source": "/proposta/recanto-aroeira-k7m2",
+      "destination": "/proposta/recanto-aroeira-k7m2/index.html"
+    },
+    {
+      "source": "/proposta/recanto-aroeira-k7m2/",
+      "destination": "/proposta/recanto-aroeira-k7m2/index.html"
+    },
     {
       "source": "/proposta-carolina-k8m3vq",
       "destination": "/proposta-carolina-k8m3vq/index.html"
