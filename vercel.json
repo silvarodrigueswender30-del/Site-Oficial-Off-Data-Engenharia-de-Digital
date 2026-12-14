@@ -104,6 +104,24 @@
                                     ]
                     },
                     {
+                        "source":  "/proposta/solar-do-forte-r7x3p",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, nofollow, noarchive"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/proposta/solar-do-forte-r7x3p/",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, nofollow, noarchive"
+                                        }
+                                    ]
+                    },
+                    {
                         "source":  "/proposta/rf-turismo-m8v4k",
                         "headers":  [
                                         {
@@ -150,6 +168,14 @@
                     }
                 ],
     "rewrites":  [
+                     {
+                         "source":  "/proposta/solar-do-forte-r7x3p",
+                         "destination":  "/proposta/solar-do-forte-r7x3p/index.html"
+                     },
+                     {
+                         "source":  "/proposta/solar-do-forte-r7x3p/",
+                         "destination":  "/proposta/solar-do-forte-r7x3p/index.html"
+                     },
                      {
                          "source":  "/proposta/rf-turismo-m8v4k",
                          "destination":  "/proposta/rf-turismo-m8v4k/index.html"
