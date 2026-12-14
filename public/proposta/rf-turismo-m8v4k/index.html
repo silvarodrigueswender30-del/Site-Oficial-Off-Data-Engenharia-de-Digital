@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#044AB3" />
+  <base href="/proposta/rf-turismo-m8v4k/" />
+  <title>Proposta Comercial · RF Turismo (Flávio) | Off Data</title>
+  <meta name="description" content="Proposta comercial exclusiva preparada pela Off Data Engenharia Digital para a RF Turismo Ubatuba." />
+  <link rel="icon" href="assets/logo-off.svg" type="image/svg+xml" />
+
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" /></noscript>
+
+  <style>
+    @font-face {
+      font-family: 'PP Neue Montreal';
+      src: url('assets/fonts/PPNeueMontreal-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'PP Neue Montreal';
+      src: url('assets/fonts/PPNeueMontreal-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --blue: #044AB3;
+      --blue-deep: #022C70;
+      --navy-start: #0A0F20;
+      --navy-end: #0A1A3A;
+      --black: #151515;
+      --surface-dark: #1C1C1E;
+      --white: #FFFFFF;
+      --ink-dark: #151515;
+      --ink-muted: #4A5568;
+      --header-capsule: rgba(1, 30, 76, 0.84);
+      --accent-cyan: #6FE3FF;
+      --ok-mint: #5BE3A8;
+      --border-light: rgba(255, 255, 255, 0.20);
+      --border-subtle: rgba(255, 255, 255, 0.14);
+      --glass-card: rgba(255, 255, 255, 0.08);
+      --glass-card-strong: rgba(255, 255, 255, 0.12);
+      --text-soft: rgba(255, 255, 255, 0.84);
+      --text-mid: rgba(255, 255, 255, 0.76);
+      --font-main: 'PP Neue Montreal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'Fragment Mono', ui-monospace, 'Courier New', monospace;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-sm: 4px;
+      --radius-md: 6px;
+      --radius-lg: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: var(--font-main);
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--white);
+      background-color: var(--black);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    ::selection {
+      background: var(--white);
+      color: #0066CC;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent-cyan);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: min(1320px, 100% - 3rem);
+      margin-inline: auto;
+    }
+
+    @media (max-width: 767px) {
+      .container {
+        width: min(1320px, 100% - 1.75rem);
+      }
+    }
+
+    /* HEADER GLASSMORPHISM OFF DATA */
+    .header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 90;
+      padding: 0.875rem 0;
+      pointer-events: none;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .header-capsule {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-height: 46px;
+      padding: 0.375rem 0.875rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--header-capsule);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      transition: background-color 320ms var(--ease-spring);
+    }
+
+    .header.is-light .header-capsule {
+      background-color: var(--blue);
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+      min-height: 44px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .brand-logo-off {
+      width: 24px;
+      height: 25px;
+      filter: brightness(0) invert(1);
+      flex-shrink: 0;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+
+    .header-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 0.75rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-soft);
+      transition: background-color 220ms var(--ease-spring), color 220ms var(--ease-spring);
+    }
+
+    .header-nav a:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+    }
+
+    .header-pill-client {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 900px) {
+      .header-nav {
+        display: none;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .header-capsule {
+        padding: 0.25rem 0.625rem;
+      }
+      .header-pill-client {
+        font-size: 0.65rem;
+      }
+    }
+
+    /* TAG TÉCNICA + CUBO PULSANTE OFF DATA */
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    .cube-tag {
+      width: 0.625rem;
+      height: 0.625rem;
+      background-color: var(--blue);
+      display: inline-block;
+      flex-shrink: 0;
+      animation: cubePulse 1.3s ease-in-out infinite;
+    }
+
+    .section--blue .cube-tag,
+    .hero .cube-tag {
+      background-color: var(--accent-cyan);
+    }
+
+    .section--light .section-tag {
+      color: var(--blue);
+    }
+
+    .section--light .cube-tag {
+      background-color: var(--blue);
+    }
+
+    @keyframes cubePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    /* BOTÕES SIGNATURE OFF DATA */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.75rem;
+      min-height: 48px;
+      padding: 0.25rem 0.25rem 0.25rem 1.125rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--white);
+      color: var(--blue);
+      font-family: var(--font-main);
+      font-size: 0.95rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 280ms var(--ease-spring), opacity 280ms var(--ease-spring);
+    }
+
+    .button:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .arrow-box {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background-color: var(--blue);
+      color: var(--white);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .arrow-box svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 380ms var(--ease-spring);
+    }
+
+    .arrow-box svg.arrow-clone {
+      position: absolute;
+      transform: translate(-145%, 145%);
+    }
+
+    .button:hover .arrow-box svg.arrow-main {
+      transform: translate(145%, -145%);
+    }
+
+    .button:hover .arrow-box svg.arrow-clone {
+      transform: translate(0, 0);
+    }
+
+    .button.button--blue {
+      background-color: var(--blue);
+      color: var(--white);
+    }
+
+    .button.button--blue .arrow-box {
+      background-color: var(--white);
+      color: var(--blue);
+    }
+
+    .button.button--ghost {
+      background-color: rgba(255, 255, 255, 0.10);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.30);
+      padding: 0.25rem 1.25rem;
+      gap: 0.625rem;
+    }
+
+    .button.button--ghost:hover {
+      background-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .button.button--ghost-dark {
+      background-color: transparent;
+      color: var(--blue);
+      border: 1px solid rgba(4, 74, 179, 0.35);
+      padding: 0.25rem 1.25rem;
+      gap: 0.625rem;
+    }
+
+    .button.button--ghost-dark:hover {
+      background-color: rgba(4, 74, 179, 0.06);
+    }
+
+    /* SEÇÕES BASE */
+    section {
+      padding: 5.5rem 0;
+      position: relative;
+    }
+
+    .section--blue {
+      background: linear-gradient(155deg, var(--blue) 0%, #03398B 100%);
+      color: var(--white);
+    }
+
+    .section--dark {
+      background-color: var(--black);
+      color: var(--white);
+    }
+
+    .section--light {
+      background-color: var(--white);
+      color: var(--ink-dark);
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-main);
+      font-weight: 400;
+      letter-spacing: -0.025em;
+      line-height: 1.06;
+    }
+
+    .section-head {
+      max-width: 48rem;
+      margin-bottom: 3rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4.2vw, 3.35rem);
+      margin-top: 1rem;
+    }
+
+    .section-lead {
+      font-size: clamp(1rem, 1.35vw, 1.1875rem);
+      color: var(--text-soft);
+      margin-top: 1rem;
+      max-width: 60ch;
+    }
+
+    .section--light .section-lead {
+      color: var(--ink-muted);
+    }
+
+    /* 1. HERO */
+    .hero {
+      padding: 8.25rem 0 5.5rem;
+      background:
+        radial-gradient(850px 460px at 88% 8%, rgba(111, 227, 255, 0.22), transparent 60%),
+        linear-gradient(135deg, var(--navy-start) 0%, var(--blue) 58%, var(--navy-end) 100%);
+      color: var(--white);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 2.5rem;
+      align-items: end;
+    }
+
+    .hero-client-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.5rem 0.875rem;
+      border-radius: var(--radius-sm);
+      background: var(--glass-card);
+      border: 1px solid var(--border-light);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-client-badge img {
+      width: 30px;
+      height: 30px;
+      object-fit: contain;
+      filter: brightness(0) invert(1);
+    }
+
+    .hero-client-badge span {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--white);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.6vw, 4rem);
+      line-height: 1.03;
+      letter-spacing: -0.03em;
+      max-width: 19ch;
+    }
+
+    .hero-desc {
+      margin-top: 1.5rem;
+      font-size: clamp(1.02rem, 1.4vw, 1.2rem);
+      color: var(--text-soft);
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      margin-top: 2.25rem;
+    }
+
+    .hero-spec-box {
+      background: var(--glass-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-spec-title {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent-cyan);
+      margin-bottom: 1rem;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .spec-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.92rem;
+    }
+
+    .spec-list li:first-child {
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .spec-list span {
+      color: var(--text-mid);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+    }
+
+    .spec-list strong {
+      font-weight: 500;
+      color: var(--white);
+      text-align: right;
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        padding: 7rem 0 4.25rem;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 2. O QUE ENCONTRAMOS */
+    .findings-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .finding-card {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.875rem;
+    }
+
+    .finding-card--good {
+      border-color: rgba(91, 227, 168, 0.35);
+      background: linear-gradient(180deg, rgba(91, 227, 168, 0.08) 0%, var(--surface-dark) 100%);
+    }
+
+    .finding-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .finding-num {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .pill-status {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      padding: 0.25rem 0.625rem;
+      border-radius: var(--radius-sm);
+      background: rgba(111, 227, 255, 0.12);
+      color: var(--accent-cyan);
+      border: 1px solid rgba(111, 227, 255, 0.28);
+    }
+
+    .pill-status--good {
+      background: rgba(91, 227, 168, 0.14);
+      color: var(--ok-mint);
+      border-color: rgba(91, 227, 168, 0.35);
+    }
+
+    .finding-card h3 {
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--white);
+    }
+
+    .finding-card p {
+      color: var(--text-soft);
+      font-size: 0.96rem;
+    }
+
+    .prints-grid {
+      margin-top: 2.25rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .print-figure {
+      background: #101114;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .print-figure img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: left top;
+      background: #0D0D0D;
+    }
+
+    .print-figure figcaption {
+      padding: 0.875rem 1rem;
+      font-size: 0.85rem;
+      color: var(--text-soft);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .print-figure figcaption strong {
+      display: block;
+      font-weight: 500;
+      color: var(--white);
+      margin-bottom: 0.2rem;
+    }
+
+    .privacy-caption {
+      margin-top: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    @media (max-width: 900px) {
+      .findings-grid, .prints-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 3. O QUE VAMOS FAZER */
+    .scope-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+    }
+
+    .scope-card {
+      background: var(--glass-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.125rem;
+    }
+
+    .scope-code {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+    }
+
+    .scope-card h3 {
+      font-size: 1.6rem;
+      font-weight: 400;
+    }
+
+    .scope-card > p {
+      color: var(--text-soft);
+      font-size: 0.98rem;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 0.25rem;
+    }
+
+    .check-list li {
+      position: relative;
+      display: block;
+      padding-left: 1.125rem;
+      font-size: 0.95rem;
+      color: var(--white);
+    }
+
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.58rem;
+      width: 6px;
+      height: 6px;
+      background-color: var(--accent-cyan);
+    }
+
+    @media (max-width: 900px) {
+      .scope-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 4. INVESTIMENTO + MINI-SIMULADOR */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: var(--surface-dark);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .price-card--featured {
+      background: linear-gradient(160deg, #07193B 0%, var(--blue) 120%);
+      border-color: rgba(111, 227, 255, 0.45);
+    }
+
+    .price-tag {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+    }
+
+    .price-card h3 {
+      font-size: 1.55rem;
+      font-weight: 500;
+    }
+
+    .price-value {
+      font-size: clamp(2.25rem, 3.6vw, 3.1rem);
+      font-weight: 400;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .price-value small {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      color: var(--text-soft);
+      letter-spacing: 0.02em;
+    }
+
+    .gift-box {
+      margin-top: auto;
+      padding: 1rem 1.125rem;
+      border-radius: var(--radius-sm);
+      background: rgba(111, 227, 255, 0.10);
+      border: 1px solid rgba(111, 227, 255, 0.38);
+      font-size: 0.93rem;
+      color: var(--white);
+    }
+
+    .gift-box strong {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+      margin-bottom: 0.25rem;
+      font-weight: 400;
+    }
+
+    .sub-note {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    /* VERBA SEMANAL + SIMULADOR */
+    .budget-panel {
+      margin-top: 1.75rem;
+      background: #0F1420;
+      border: 1px solid rgba(111, 227, 255, 0.28);
+      border-radius: var(--radius-md);
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .budget-info h3 {
+      font-size: 1.65rem;
+      margin-top: 0.65rem;
+    }
+
+    .budget-info p {
+      color: var(--text-soft);
+      margin-top: 0.75rem;
+      font-size: 0.96rem;
+    }
+
+    .budget-cycle {
+      margin-top: 1.125rem;
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      color: var(--white);
+    }
+
+    .sim-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+    }
+
+    .sim-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .sim-label-row output {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      color: var(--accent-cyan);
+    }
+
+    .sim-range-wrap {
+      padding: 0.25rem 0;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      min-height: 44px;
+      height: 44px;
+      background: transparent;
+      cursor: pointer;
+      accent-color: var(--accent-cyan);
+    }
+
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0.75rem 0 1.25rem;
+    }
+
+    .sim-preset {
+      min-height: 44px;
+      padding: 0 0.875rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--white);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: background-color 200ms var(--ease-spring), border-color 200ms var(--ease-spring);
+    }
+
+    .sim-preset[aria-pressed="true"],
+    .sim-preset:hover {
+      background: var(--blue);
+      border-color: var(--accent-cyan);
+    }
+
+    .sim-outputs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.75rem;
+    }
+
+    .sim-metric {
+      background: rgba(4, 74, 179, 0.25);
+      border: 1px solid rgba(111, 227, 255, 0.28);
+      border-radius: var(--radius-sm);
+      padding: 0.875rem;
+    }
+
+    .sim-metric span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      color: var(--text-soft);
+    }
+
+    .sim-metric strong {
+      display: block;
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--white);
+      margin-top: 0.25rem;
+    }
+
+    .sim-disclaimer {
+      margin-top: 0.875rem;
+      font-size: 0.82rem;
+      color: #D9EBFF;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 960px) {
+      .pricing-grid, .budget-panel {
+        grid-template-columns: 1fr;
+      }
+      .price-card, .budget-panel {
+        padding: 1.5rem;
+      }
+    }
+
+    /* 5. COMO FUNCIONA NA PRÁTICA */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+    }
+
+    .step-card {
+      background: var(--glass-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.625rem;
+    }
+
+    .step-when {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--accent-cyan);
+    }
+
+    .step-card h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+    }
+
+    .step-card p {
+      font-size: 0.91rem;
+      color: var(--text-soft);
+    }
+
+    .honesty-note {
+      margin-top: 1.75rem;
+      padding: 1.25rem 1.5rem;
+      border-radius: var(--radius-sm);
+      background: rgba(10, 15, 32, 0.45);
+      border: 1px solid var(--border-light);
+      color: var(--text-soft);
+      font-size: 0.94rem;
+    }
+
+    @media (max-width: 1080px) {
+      .timeline {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .timeline {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* 6. FAQ */
+    .faq-list {
+      max-width: 56rem;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .faq-btn {
+      width: 100%;
+      min-height: 56px;
+      padding: 1.25rem 0;
+      background: transparent;
+      border: 0;
+      color: var(--white);
+      font-family: var(--font-main);
+      font-size: 1.125rem;
+      font-weight: 500;
+      text-align: left;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--accent-cyan);
+      margin-right: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .faq-q-text {
+      flex: 1;
+    }
+
+    .faq-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-family: var(--font-mono);
+      font-size: 1.1rem;
+      transition: transform 240ms var(--ease-spring), background-color 240ms var(--ease-spring);
+    }
+
+    .faq-btn[aria-expanded="true"] .faq-icon {
+      background-color: var(--blue);
+      border-color: var(--accent-cyan);
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      padding: 0 0 1.35rem 2.25rem;
+      color: var(--text-soft);
+      font-size: 0.96rem;
+      max-width: 65ch;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      .faq-panel {
+        padding-left: 0;
+      }
+    }
+
+    /* 7. CTA FINAL (CAIXA BRANCA OFF DATA) */
+    .cta-box {
+      padding: 5.5rem 0;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(2.2rem, 4.4vw, 3.85rem);
+      font-weight: 500;
+      color: var(--blue);
+      line-height: 0.98;
+      margin-top: 1rem;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      margin-top: 2rem;
+    }
+
+    .cta-summary {
+      background: #F4F7FC;
+      border: 1px solid #D5E1F5;
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      color: var(--ink-dark);
+    }
+
+    .cta-summary h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--blue);
+      margin-bottom: 0.875rem;
+    }
+
+    .cta-summary ul {
+      list-style: none;
+      display: grid;
+      gap: 0.625rem;
+      font-size: 0.93rem;
+      color: #253247;
+    }
+
+    @media (max-width: 900px) {
+      .cta-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* FOOTER OFF DATA */
+    .footer {
+      background-color: var(--black);
+      color: var(--text-soft);
+      padding: 2.5rem 0;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .footer-brand a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      text-decoration: underline;
+    }
+
+    /* REVEAL SUTIL */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 560ms var(--ease-spring), transform 560ms var(--ease-spring);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header" id="topHeader">
+    <div class="container header-inner">
+      <div class="header-capsule">
+        <a href="#inicio" class="brand-link" aria-label="Off Data Engenharia Digital">
+          <img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="24" height="25" />
+          <span>Off Data</span>
+        </a>
+        <nav class="header-nav" aria-label="Navegação da proposta">
+          <a href="#diagnostico">Diagnóstico</a>
+          <a href="#escopo">Escopo</a>
+          <a href="#investimento">Investimento</a>
+          <a href="#como-funciona">Prazos</a>
+          <a href="#faq">Dúvidas</a>
+        </nav>
+      </div>
+      <div class="header-capsule">
+        <span class="header-pill-client">Proposta · RF Turismo · Flávio</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-client-badge">
+            <img src="assets/logo-rf.svg" alt="Logo RF Turismo" width="30" height="30" />
+            <span>Proposta para a RF Turismo · Flávio</span>
+          </div>
+          <h1>Flávio, a RF Turismo já tem nota 5,0 no Google. Agora vamos transformar isso em mais conversas no WhatsApp.</h1>
+          <p class="hero-desc">
+            O site da RF Turismo já foi desenvolvido e está pronto para ir ao ar com domínio próprio. Junto com a organização do Perfil da Empresa no Google e anúncios direcionados ao WhatsApp, criamos uma base clara para o turista encontrar você antes da concorrência.
+          </p>
+          <div class="hero-actions">
+            <a href="#investimento" class="button">
+              <span>Ver proposta</span>
+              <span class="arrow-box" aria-hidden="true">
+                <svg class="arrow-main" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                <svg class="arrow-clone" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a href="#aprovar" class="button button--ghost" data-wa="Olá! Aqui é o Flávio da RF Turismo. Vi a proposta e quero tirar uma dúvida.">
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-spec-box" aria-label="Resumo rápido da proposta">
+          <div class="hero-spec-title">// Resumo do que encontramos</div>
+          <ul class="spec-list">
+            <li><span>Google Maps</span><strong>5,0 ★ (119 avaliações)</strong></li>
+            <li><span>Site novo</span><strong>Pronto em prévia</strong></li>
+            <li><span>Website no Google</span><strong>Ainda não cadastrado</strong></li>
+            <li><span>Instagram</span><strong>2.708 seguidores</strong></li>
+            <li><span>Embarque</span><strong>Itaguá · Ubatuba/SP</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. O QUE ENCONTRAMOS -->
+    <section class="section--dark" id="diagnostico">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Diagnóstico real · 14/12/2026</span>
+          <h2>O que encontramos ao analisar a RF Turismo</h2>
+          <p class="section-lead">
+            Analisamos o site já desenvolvido, o Perfil da Empresa no Google e o Instagram sem alterar nada. A base de confiança já existe — o ganho agora está em conectar e ativar esses canais.
+          </p>
+        </div>
+
+        <div class="findings-grid">
+          <article class="finding-card finding-card--good reveal">
+            <div class="finding-meta">
+              <span class="finding-num">01 / PONTO FORTE</span>
+              <span class="pill-status pill-status--good">Ativo real</span>
+            </div>
+            <h3>Reputação 5,0 no Google e site pronto</h3>
+            <p>
+              A ficha <strong>RF Turismo Ubatuba - Passeios de Lancha</strong> soma <strong>119 avaliações nota 5,0</strong>, com elogios ao Flávio (Cebola), à Patrícia e ao credenciamento na Ilha das Couves, além de respostas atenciosas do dono e 121 fotos. O site novo já está desenvolvido com frota, ilhas e botões de WhatsApp.
+            </p>
+          </article>
+
+          <article class="finding-card reveal">
+            <div class="finding-meta">
+              <span class="finding-num">02 / GOOGLE MAPS</span>
+              <span class="pill-status">Oportunidade</span>
+            </div>
+            <h3>Perfil no Google ainda sem site cadastrado</h3>
+            <p>
+              Hoje a ficha do Google Maps exibe <strong>"Adicionar website"</strong> e não possui postagens recentes. Em buscas locais no Maps por <em>"passeio de barco Ubatuba"</em> e <em>"passeio de lancha Ubatuba"</em>, concorrentes da própria Av. Leovigildo Dias Vieira com site ativo e anúncios aparecem primeiro.
+            </p>
+          </article>
+
+          <article class="finding-card reveal">
+            <div class="finding-meta">
+              <span class="finding-num">03 / SITE E DOMÍNIO</span>
+              <span class="pill-status">Ajuste rápido</span>
+            </div>
+            <h3>Endereço provisório e ajustes técnicos antes da entrega</h3>
+            <p>
+              A prévia atual está em <code>rf-turismo.vercel.app</code>. Publicar em um domínio próprio (como <code>www.rfturismoubatuba.com.br</code>) junto com ajustes de SEO local e velocidade no celular aumenta a confiança de quem compara operadoras antes de chamar no WhatsApp.
+            </p>
+          </article>
+
+          <article class="finding-card reveal">
+            <div class="finding-meta">
+              <span class="finding-num">04 / INSTAGRAM E ANÚNCIOS</span>
+              <span class="pill-status">Oportunidade</span>
+            </div>
+            <h3>Audiência construída, mas sem anúncios contínuos</h3>
+            <p>
+              O perfil <strong>@rfturismoubatuba</strong> já soma <strong>2.708 seguidores</strong> e 389 posts, porém com publicações recentes espaçadas e link na bio que ainda não leva para o site. Somar conteúdo constante com anúncios direcionados ao WhatsApp ajuda a gerar novas conversas todas as semanas.
+            </p>
+          </article>
+        </div>
+
+        <div class="prints-grid">
+          <figure class="print-figure reveal">
+            <img src="assets/prints/site-rf.webp" alt="Captura do site desenvolvido em rf-turismo.vercel.app" width="960" height="600" loading="lazy" />
+            <figcaption>
+              <strong>Site já desenvolvido</strong>
+              Estrutura pronta para ajustes técnicos e publicação em domínio próprio.
+            </figcaption>
+          </figure>
+
+          <figure class="print-figure reveal">
+            <img src="assets/prints/google-maps-rf.webp" alt="Ficha da RF Turismo no Google Maps com nota 5,0 e 119 avaliações" width="960" height="720" loading="lazy" />
+            <figcaption>
+              <strong>Google Maps (5,0 · 119 avaliações)</strong>
+              Ficha bem avaliada no Itaguá, ainda sem o site oficial vinculado.
+            </figcaption>
+          </figure>
+
+          <figure class="print-figure reveal">
+            <img src="assets/prints/instagram-rf.webp" alt="Perfil público @rfturismoubatuba no Instagram com 2.708 seguidores" width="960" height="720" loading="lazy" />
+            <figcaption>
+              <strong>Instagram @rfturismoubatuba</strong>
+              2.708 seguidores e destaques ativos, pronto para ganhar constância e anúncios.
+            </figcaption>
+          </figure>
+        </div>
+        <p class="privacy-caption">Capturas coletadas em 14/12/2026 exclusivamente para análise interna desta proposta comercial.</p>
+      </div>
+    </section>
+
+    <!-- 3. O QUE VAMOS FAZER -->
+    <section class="section--blue" id="escopo">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Plano de ação</span>
+          <h2>O que vamos fazer pela RF Turismo</h2>
+          <p class="section-lead">
+            Duas frentes simples que se completam: o site pronto no ar transmite confiança; o gerenciamento de anúncios leva interessados direto para o seu WhatsApp.
+          </p>
+        </div>
+
+        <div class="scope-grid">
+          <article class="scope-card reveal">
+            <span class="scope-code">Frente 01 · Presença Própria</span>
+            <h3>Site profissional no ar + Brinde Google Maps</h3>
+            <p>
+              Você não começa do zero: pegamos o site que já desenvolvemos, fazemos os ajustes finais de desempenho e SEO e colocamos no ar para a RF Turismo.
+            </p>
+            <ul class="check-list">
+              <li>Entrega completa e publicação do site desenvolvido para a RF Turismo</li>
+              <li>Ajustes de carregamento mobile, botões de WhatsApp e dados locais de Ubatuba</li>
+              <li>Configuração no domínio próprio recomendado (<code>www.rfturismoubatuba.com.br</code>)</li>
+              <li><strong>Brinde — 2 meses de gerenciamento do Perfil da Empresa no Google (Google Maps):</strong> vinculação do site, revisão de categoria/serviços, fotos e atualizações para trabalharmos para a empresa aparecer melhor nas buscas e no Maps</li>
+            </ul>
+          </article>
+
+          <article class="scope-card reveal">
+            <span class="scope-code">Frente 02 · Aquisição Direta</span>
+            <h3>Anúncios no Facebook e Instagram + Brinde Social Media</h3>
+            <p>
+              Campanhas feitas para quem está planejando passeios em Ubatuba e no Litoral Norte clicar e iniciar conversa direto no WhatsApp da RF Turismo.
+            </p>
+            <ul class="check-list">
+              <li>Criação e gerenciamento de anúncios no Facebook e Instagram com foco em conversas no WhatsApp</li>
+              <li>Segmentação para turistas, famílias e grupos interessados em passeio de lancha</li>
+              <li>Acompanhamento contínuo e relatório semanal do valor investido e dos contatos gerados</li>
+              <li><strong>Brinde — 2 meses de social media:</strong> gerenciamento do Instagram da RF Turismo com criação de conteúdo e publicações para manter o perfil ativo enquanto os anúncios rodam</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INVESTIMENTO + MINI-SIMULADOR -->
+    <section class="section--dark" id="investimento">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Condições comerciais</span>
+          <h2>Investimento transparente, sem letras miúdas</h2>
+          <p class="section-lead">
+            Valores separados entre o trabalho de entrega/gestão da Off Data, o registro anual do domínio e a verba semanal dos anúncios.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card--featured reveal">
+            <span class="price-tag">01 · Entrega do site</span>
+            <h3>Site Profissional</h3>
+            <div class="price-value">
+              R$ 300 <small>pagamento único</small>
+            </div>
+            <ul class="check-list">
+              <li>Site já desenvolvido, entregue pronto, ajustado e colocado no ar</li>
+              <li>Estrutura mobile-first com frota, ilhas, valores e dúvidas frequentes</li>
+              <li>Botões diretos para o WhatsApp da RF Turismo</li>
+              <li>Preparação técnica para buscas locais em Ubatuba</li>
+            </ul>
+            <div class="gift-box">
+              <strong>Brinde incluso</strong>
+              2 meses de gerenciamento do Perfil da Empresa no Google (Google Maps) para ajudar o site e a empresa a aparecerem melhor nas buscas e no Maps.
+            </div>
+            <p class="sub-note">
+              <strong>Domínio próprio recomendado:</strong> <code>www.rfturismoubatuba.com.br</code> — <strong>R$ 80,00 pagos 1x ao ano</strong> (custo anual do endereço próprio, separado do valor do site).
+            </p>
+          </article>
+
+          <article class="price-card reveal">
+            <span class="price-tag">02 · Gestão mensal de tráfego</span>
+            <h3>Gerenciamento de Anúncios</h3>
+            <div class="price-value">
+              R$ 350 <small>por mês</small>
+            </div>
+            <ul class="check-list">
+              <li>Gestão de campanhas no Facebook e Instagram</li>
+              <li>Foco em gerar conversas reais no WhatsApp</li>
+              <li>Ajustes de público, criativos e orçamento conforme a demanda</li>
+              <li>Resumo semanal transparente de investimento e contatos</li>
+            </ul>
+            <div class="gift-box">
+              <strong>Brinde incluso</strong>
+              2 meses de social media (gerenciamento do Instagram da empresa, com publicações e criação de conteúdo).
+            </div>
+            <p class="sub-note">
+              <strong>Após os 2 meses de bônus:</strong> ao concluir os 2 meses de brinde, apresentamos uma oferta opcional para você decidir se deseja continuar com o serviço de social media.
+            </p>
+          </article>
+        </div>
+
+        <!-- VERBA SEMANAL + MINI-SIMULADOR -->
+        <div class="budget-panel reveal" id="simulador">
+          <div class="budget-info">
+            <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Verba dos anúncios (separada)</span>
+            <h3>Ciclo semanal de verba com transparência</h3>
+            <p>
+              A verba dos anúncios é separada do gerenciamento mensal de R$ 350/mês. A referência recomendada para turismo é <strong>R$ 20 por dia (R$ 140 por semana)</strong>, enviada semanalmente para a conta da Off Data.
+            </p>
+            <div class="budget-cycle">
+              <div><strong>1. Envio semanal:</strong> você envia a verba da semana para a conta da Off Data.</div>
+              <div><strong>2. Campanhas no ar:</strong> colocamos e mantemos os anúncios rodando enquanto a verba da semana for enviada.</div>
+              <div><strong>3. Relatório toda semana:</strong> você recebe um resumo claro do valor investido e dos contatos gerados no WhatsApp.</div>
+            </div>
+          </div>
+
+          <div class="sim-box">
+            <div class="sim-label-row">
+              <label for="dailyBudget"><strong>Simulador de verba diária</strong></label>
+              <output id="outDaily" for="dailyBudget">R$ 20 / dia</output>
+            </div>
+            <div class="sim-range-wrap">
+              <input id="dailyBudget" type="range" min="15" max="100" step="5" value="20" aria-label="Escolher verba diária de anúncios em reais" />
+            </div>
+            <div class="sim-presets" role="group" aria-label="Valores rápidos de verba diária">
+              <button type="button" class="sim-preset" data-val="20" aria-pressed="true">R$ 20/dia (Ref.)</button>
+              <button type="button" class="sim-preset" data-val="35" aria-pressed="false">R$ 35/dia</button>
+              <button type="button" class="sim-preset" data-val="50" aria-pressed="false">R$ 50/dia</button>
+            </div>
+            <div class="sim-outputs" aria-live="polite">
+              <div class="sim-metric">
+                <span>Verba por semana (7 dias)</span>
+                <strong id="outWeekly">R$ 140</strong>
+              </div>
+              <div class="sim-metric">
+                <span>Referência mensal (30 dias)</span>
+                <strong id="outMonthly">R$ 600</strong>
+              </div>
+            </div>
+            <p class="sim-disclaimer">
+              <strong>Importante:</strong> esta simulação mostra <strong>apenas a verba dos anúncios</strong> (mídia semanal/mensal) e <strong>não inclui</strong> o valor do gerenciamento mensal (R$ 350/mês).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMO FUNCIONA NA PRÁTICA -->
+    <section class="section--blue" id="como-funciona">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Linha do tempo</span>
+          <h2>Como funciona na prática</h2>
+          <p class="section-lead">
+            Passo a passo direto, sem burocracia. Os prazos abaixo são uma <strong>estimativa</strong> e dependem da aprovação e do envio de acessos/fotos pendentes.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="step-card reveal">
+            <span class="step-when">Estimativa · Dias 1 a 2</span>
+            <h3>Início e alinhamento</h3>
+            <p>Confirmação das informações do site (fotos das lanchas, roteiros e valores) e registro do domínio <code>www.rfturismoubatuba.com.br</code>.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-when">Estimativa · Dias 3 a 5</span>
+            <h3>Site no ar</h3>
+            <p>Ajustes técnicos finais no site já desenvolvido e publicação oficial no domínio próprio com WhatsApp testado.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-when">Estimativa · Semana 1</span>
+            <h3>Google Maps ativado</h3>
+            <p>Cadastro do site oficial na ficha da RF Turismo e início dos 2 meses de gerenciamento de brinde no Perfil da Empresa.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-when">Estimativa · Semana 2+</span>
+            <h3>Anúncios e resumo semanal</h3>
+            <p>Com a verba semanal enviada, os anúncios entram no ar levando interessados ao WhatsApp e você recebe relatório semanal.</p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-when">Estimativa · 2 meses bônus</span>
+            <h3>Social media no ar</h3>
+            <p>Criação de conteúdo e publicações no Instagram durante os 2 meses de brinde; ao final, apresentamos oferta para continuidade.</p>
+          </article>
+        </div>
+
+        <div class="honesty-note reveal">
+          <strong>Compromisso de clareza:</strong> trabalhamos com boas práticas para a RF Turismo aparecer melhor no Google e gerar conversas qualificadas nos anúncios. Não prometemos posição fixa nem número garantido de vendas, porque o desempenho depende da concorrência, avaliações, temporada, orçamento semanal e tempo.
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PERGUNTAS FREQUENTES -->
+    <section class="section--dark" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Dúvidas comuns</span>
+          <h2>Perguntas frequentes</h2>
+          <p class="section-lead">Respostas diretas sobre verba semanal, propriedade do site, prazos e acompanhamento.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+              <span class="faq-num">01</span>
+              <span class="faq-q-text">Preciso pagar verba de anúncios toda semana?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              Sim, enquanto quiser manter os anúncios rodando. No ciclo semanal, você envia a verba da semana para a conta da Off Data (referência de R$ 20/dia = R$ 140/semana), nós mantemos as campanhas no ar e enviamos o resumo do que foi investido. Se em alguma semana decidir pausar, as campanhas param até o próximo envio.
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span class="faq-num">02</span>
+              <span class="faq-q-text">Posso parar quando quiser?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              Sim. A verba semanal já funciona sob demanda (só roda quando enviada), e as condições de aviso para encerrar o gerenciamento mensal são combinadas de forma simples e transparente antes de começar.
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span class="faq-num">03</span>
+              <span class="faq-q-text">O site é meu?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              Sim. Após o pagamento único de R$ 300, o site é ajustado e entregue para a RF Turismo no endereço próprio recomendado (<code>www.rfturismoubatuba.com.br</code>, com taxa anual do domínio de R$ 80,00/ano).
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span class="faq-num">04</span>
+              <span class="faq-q-text">Quanto tempo até aparecer resultado?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              Não existe prazo único garantido. Nos anúncios pagos (Facebook e Instagram), as primeiras conversas no WhatsApp costumam surgir logo nos primeiros dias após a ativação, dependendo da verba e da procura da semana. Já nas buscas orgânicas do Google e do Maps, o fortalecimento é gradual ao longo das semanas.
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              <span class="faq-num">05</span>
+              <span class="faq-q-text">Vocês garantem a primeira página do Google?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              Não. Nenhuma agência controla o algoritmo do Google. O que garantimos é o trabalho técnico no site e a gestão organizada do Perfil da Empresa para a RF Turismo aparecer melhor nas buscas e no Maps — lembrando que o posicionamento depende de concorrência, avaliações, orçamento e tempo.
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+              <span class="faq-num">06</span>
+              <span class="faq-q-text">Como acompanho o que foi investido e os contatos gerados?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              Toda semana enviamos um resumo direto no WhatsApp mostrando quanto da verba foi investido nas plataformas de anúncio e quantos contatos foram iniciados no seu WhatsApp.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CHAMADA FINAL -->
+    <section class="section--light cta-box" id="aprovar">
+      <div class="container cta-grid">
+        <div class="reveal">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Próximo passo</span>
+          <h2>Vamos colocar o site no ar e trazer novas conversas no WhatsApp.</h2>
+          <p class="section-lead">
+            Flávio, se fizer sentido para a RF Turismo, é só confirmar pelo WhatsApp. Ajustamos o domínio, publicamos o site pronto e iniciamos o trabalho esta semana.
+          </p>
+          <div class="cta-actions">
+            <a href="#" class="button button--blue" data-wa="Olá! Aqui é o Flávio da RF Turismo. Vi a proposta e quero aprovar para começarmos.">
+              <span>Aprovar proposta</span>
+              <span class="arrow-box" aria-hidden="true">
+                <svg class="arrow-main" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                <svg class="arrow-clone" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a href="https://rf-turismo.vercel.app/" target="_blank" rel="noopener noreferrer" class="button button--ghost-dark">
+              <span>Ver prévia do site pronto</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="cta-summary reveal" aria-label="Resumo dos valores">
+          <h3>Resumo da proposta</h3>
+          <ul>
+            <li><strong>Site profissional pronto no ar:</strong> R$ 300 (pagamento único) + brinde 2 meses de Perfil Google</li>
+            <li><strong>Domínio próprio (.com.br):</strong> R$ 80,00 (pago 1x ao ano)</li>
+            <li><strong>Gerenciamento de anúncios:</strong> R$ 350/mês + brinde 2 meses de social media</li>
+            <li><strong>Verba dos anúncios:</strong> referência R$ 20/dia (R$ 140/semana), enviada semanalmente com relatório</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="22" height="23" />
+        <span>Off Data Engenharia Digital · <a href="https://www.offdata.digital/">offdata.digital</a></span>
+      </div>
+      <span>Proposta confidencial preparada para RF Turismo · Flávio</span>
+    </div>
+  </footer>
+
+  <script>
+    // Configuração do WhatsApp oficial da Off Data (formato 55 + DDD + número)
+    const WHATSAPP_NUMBER = "5534992362596";
+
+    document.querySelectorAll("[data-wa]").forEach((el) => {
+      const msg = el.getAttribute("data-wa") || "Olá! Vi a proposta da RF Turismo e gostaria de conversar.";
+      el.setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg));
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    });
+
+    // Mini-simulador de verba dos anúncios
+    const slider = document.getElementById("dailyBudget");
+    const outDaily = document.getElementById("outDaily");
+    const outWeekly = document.getElementById("outWeekly");
+    const outMonthly = document.getElementById("outMonthly");
+    const presets = document.querySelectorAll(".sim-preset");
+
+    const fmtBRL = (val) => val.toLocaleString("pt-BR", {
+      style: "currency",
+      currency: "BRL",
+      maximumFractionDigits: 0
+    });
+
+    function updateSim(val) {
+      const daily = Number(val);
+      outDaily.textContent = fmtBRL(daily) + " / dia";
+      outWeekly.textContent = fmtBRL(daily * 7);
+      outMonthly.textContent = fmtBRL(daily * 30);
+      presets.forEach((btn) => {
+        btn.setAttribute("aria-pressed", Number(btn.dataset.val) === daily ? "true" : "false");
+      });
+    }
+
+    slider.addEventListener("input", (e) => updateSim(e.target.value));
+    presets.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        slider.value = btn.dataset.val;
+        updateSim(btn.dataset.val);
+      });
+    });
+    updateSim(slider.value);
+
+    // Acordeão FAQ acessível
+    document.querySelectorAll(".faq-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        const panel = document.getElementById(btn.getAttribute("aria-controls"));
+        btn.setAttribute("aria-expanded", String(!expanded));
+        if (panel) panel.hidden = expanded;
+      });
+    });
+
+    // Header adapta sobre a seção branca CTA
+    const headerEl = document.getElementById("topHeader");
+    const ctaSection = document.getElementById("aprovar");
+    if ("IntersectionObserver" in window && ctaSection && headerEl) {
+      const headerObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          headerEl.classList.toggle("is-light", entry.isIntersecting);
+        });
+      }, { rootMargin: "-40px 0px -85% 0px", threshold: 0 });
+      headerObs.observe(ctaSection);
+    }
+
+    // Scroll reveal respeitando prefers-reduced-motion
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reveals = document.querySelectorAll(".reveal");
+    if (prefersReduced || !("IntersectionObserver" in window)) {
+      reveals.forEach((el) => el.classList.add("is-visible"));
+    } else {
+      const revObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revObs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      reveals.forEach((el) => revObs.observe(el));
+    }
+  </script>
+</body>
+</html>

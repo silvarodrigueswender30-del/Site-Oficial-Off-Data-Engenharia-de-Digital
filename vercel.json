@@ -104,6 +104,24 @@
                                     ]
                     },
                     {
+                        "source":  "/proposta/rf-turismo-m8v4k",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, nofollow, noarchive"
+                                        }
+                                    ]
+                    },
+                    {
+                        "source":  "/proposta/rf-turismo-m8v4k/",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, nofollow, noarchive"
+                                        }
+                                    ]
+                    },
+                    {
                         "source":  "/proposta/recanto-aroeira-k7m2",
                         "headers":  [
                                         {
@@ -132,6 +150,14 @@
                     }
                 ],
     "rewrites":  [
+                     {
+                         "source":  "/proposta/rf-turismo-m8v4k",
+                         "destination":  "/proposta/rf-turismo-m8v4k/index.html"
+                     },
+                     {
+                         "source":  "/proposta/rf-turismo-m8v4k/",
+                         "destination":  "/proposta/rf-turismo-m8v4k/index.html"
+                     },
                      {
                          "source":  "/proposta/recanto-aroeira-k7m2",
                          "destination":  "/proposta/recanto-aroeira-k7m2/index.html"
