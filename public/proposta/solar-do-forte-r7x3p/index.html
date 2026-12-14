@@ -442,6 +442,12 @@
       background: rgba(255, 206, 115, 0.12);
       color: var(--warn-amber);
       border-color: rgba(255, 206, 115, 0.35);
+      animation: warnPulse 2.4s ease-in-out infinite;
+    }
+
+    @keyframes warnPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 206, 115, 0); }
+      50% { box-shadow: 0 0 0 4px rgba(255, 206, 115, 0.14); }
     }
 
     .scores-grid {
@@ -452,6 +458,8 @@
     }
 
     .score-card {
+      position: relative;
+      overflow: hidden;
       background: var(--surface-dark);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
@@ -459,7 +467,37 @@
       display: flex;
       flex-direction: column;
       gap: 0.875rem;
+      transition:
+        opacity 680ms var(--ease-spring),
+        transform 680ms var(--ease-spring),
+        border-color 300ms var(--ease-spring),
+        box-shadow 300ms var(--ease-spring);
     }
+
+    .score-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, #FF7A7A 0%, var(--warn-amber) 60%, var(--accent-cyan) 100%);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 900ms var(--ease-spring) 220ms;
+    }
+
+    .score-card.is-visible::before {
+      transform: scaleX(1);
+    }
+
+    .score-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 206, 115, 0.55);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
+    }
+
+    .score-card:nth-child(1) { transition-delay: 0ms; }
+    .score-card:nth-child(2) { transition-delay: 140ms; }
+    .score-card:nth-child(3) { transition-delay: 280ms; }
 
     .score-top {
       display: flex;
@@ -481,6 +519,7 @@
       letter-spacing: -0.03em;
       line-height: 1;
       color: var(--white);
+      font-variant-numeric: tabular-nums;
     }
 
     .score-value small {
@@ -489,18 +528,46 @@
       color: var(--text-mid);
     }
 
+    [data-count] {
+      font-variant-numeric: tabular-nums;
+    }
+
     .score-bar {
       width: 100%;
-      height: 6px;
+      height: 8px;
       background: rgba(255, 255, 255, 0.12);
-      border-radius: 3px;
+      border-radius: 4px;
       overflow: hidden;
+      position: relative;
     }
 
     .score-bar-fill {
+      position: relative;
       height: 100%;
       background: linear-gradient(90deg, #FF7A7A 0%, var(--warn-amber) 100%);
-      border-radius: 3px;
+      border-radius: 4px;
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 1200ms var(--ease-spring) 280ms;
+      overflow: hidden;
+    }
+
+    .score-card.is-visible .score-bar-fill {
+      transform: scaleX(1);
+    }
+
+    .score-bar-fill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+      transform: translateX(-120%);
+      animation: barSweep 2.6s ease-in-out infinite;
+    }
+
+    @keyframes barSweep {
+      0% { transform: translateX(-120%); }
+      60%, 100% { transform: translateX(220%); }
     }
 
     .score-card h3 { font-size: 1.25rem; font-weight: 500; }
@@ -549,7 +616,14 @@
       display: flex;
       flex-direction: column;
       gap: 0.875rem;
+      transition:
+        opacity 680ms var(--ease-spring),
+        transform 680ms var(--ease-spring),
+        border-color 280ms var(--ease-spring);
     }
+
+    .error-box:nth-child(2) { transition-delay: 140ms; }
+    .error-box:hover { border-color: rgba(111, 227, 255, 0.38); transform: translateY(-3px); }
 
     .error-box h3 { font-size: 1.35rem; font-weight: 500; }
 
@@ -567,7 +641,16 @@
       overflow: hidden;
       display: flex;
       flex-direction: column;
+      transition:
+        opacity 680ms var(--ease-spring),
+        transform 680ms var(--ease-spring),
+        border-color 280ms var(--ease-spring);
     }
+
+    .print-figure:nth-child(2) { transition-delay: 110ms; }
+    .print-figure:nth-child(3) { transition-delay: 220ms; }
+    .print-figure:nth-child(4) { transition-delay: 330ms; }
+    .print-figure:hover { border-color: rgba(111, 227, 255, 0.45); transform: translateY(-3px); }
 
     .print-figure img {
       width: 100%;
@@ -575,6 +658,11 @@
       object-fit: cover;
       object-position: left top;
       background: #0D0D0D;
+      transition: transform 480ms var(--ease-spring);
+    }
+
+    .print-figure:hover img {
+      transform: scale(1.025);
     }
 
     .print-figure figcaption {
@@ -607,6 +695,112 @@
     }
 
     /* 3. DEPENDÊNCIA DE OTAs */
+    .ota-metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .ota-metric-card {
+      position: relative;
+      overflow: hidden;
+      background: rgba(10, 15, 32, 0.45);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      transition:
+        opacity 680ms var(--ease-spring),
+        transform 680ms var(--ease-spring),
+        border-color 280ms var(--ease-spring),
+        box-shadow 280ms var(--ease-spring);
+    }
+
+    .ota-metric-card:nth-child(2) { transition-delay: 140ms; }
+    .ota-metric-card:nth-child(3) { transition-delay: 280ms; }
+    .ota-metric-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent-cyan);
+      box-shadow: 0 18px 36px rgba(2, 20, 56, 0.35);
+    }
+
+    .ota-metric-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--ok-mint));
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 900ms var(--ease-spring) 200ms;
+    }
+
+    .ota-metric-card--warn::before {
+      background: linear-gradient(90deg, #FF7A7A, var(--warn-amber));
+    }
+
+    .ota-metric-card.is-visible::before {
+      transform: scaleX(1);
+    }
+
+    .ota-metric-num {
+      font-size: clamp(2.1rem, 3.4vw, 2.85rem);
+      font-weight: 400;
+      letter-spacing: -0.03em;
+      line-height: 1;
+      color: var(--white);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ota-metric-desc {
+      font-size: 0.92rem;
+      color: var(--text-soft);
+    }
+
+    .ota-bar {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 0.25rem;
+    }
+
+    .ota-bar-fill {
+      position: relative;
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--accent-cyan) 0%, var(--ok-mint) 100%);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 1200ms var(--ease-spring) 280ms;
+      overflow: hidden;
+    }
+
+    .ota-metric-card--warn .ota-bar-fill {
+      background: linear-gradient(90deg, #FF7A7A 0%, var(--warn-amber) 100%);
+    }
+
+    .ota-metric-card.is-visible .ota-bar-fill {
+      transform: scaleX(1);
+    }
+
+    .ota-bar-fill::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.55) 50%, transparent 100%);
+      transform: translateX(-120%);
+      animation: barSweep 2.6s ease-in-out infinite;
+    }
+
+    @media (max-width: 960px) {
+      .ota-metrics-grid { grid-template-columns: 1fr; }
+    }
+
     .ota-panel {
       display: grid;
       grid-template-columns: 1fr 1.15fr;
@@ -619,6 +813,12 @@
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       padding: 1.75rem;
+      transition: opacity 680ms var(--ease-spring), transform 680ms var(--ease-spring), border-color 280ms var(--ease-spring);
+    }
+
+    .ota-card:hover {
+      border-color: rgba(111, 227, 255, 0.45);
+      transform: translateY(-3px);
     }
 
     .ota-card h3 { font-size: 1.4rem; margin-bottom: 0.875rem; }
@@ -639,20 +839,49 @@
       background: rgba(10, 15, 32, 0.45);
       border: 1px solid var(--border-light);
       color: var(--white);
+      opacity: 0;
+      transform: translateY(10px);
+      transition:
+        opacity 480ms var(--ease-spring),
+        transform 480ms var(--ease-spring),
+        border-color 220ms var(--ease-spring),
+        background-color 220ms var(--ease-spring);
     }
+
+    .ota-card.is-visible .ota-chip { opacity: 1; transform: none; }
+    .ota-card.is-visible .ota-chip:nth-child(1) { transition-delay: 80ms; }
+    .ota-card.is-visible .ota-chip:nth-child(2) { transition-delay: 140ms; }
+    .ota-card.is-visible .ota-chip:nth-child(3) { transition-delay: 200ms; }
+    .ota-card.is-visible .ota-chip:nth-child(4) { transition-delay: 260ms; }
+    .ota-card.is-visible .ota-chip:nth-child(5) { transition-delay: 320ms; }
+    .ota-card.is-visible .ota-chip:nth-child(6) { transition-delay: 380ms; }
+    .ota-chip:hover { border-color: var(--accent-cyan); background: rgba(4, 74, 179, 0.55); transform: translateY(-2px); }
 
     .compare-table {
       background: rgba(10, 15, 32, 0.45);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       overflow: hidden;
+      transition: opacity 680ms var(--ease-spring) 120ms, transform 680ms var(--ease-spring) 120ms, border-color 280ms var(--ease-spring);
     }
+
+    .compare-table:hover { border-color: rgba(111, 227, 255, 0.45); }
 
     .compare-row {
       display: grid;
       grid-template-columns: 1fr 1fr 1fr;
       border-top: 1px solid var(--border-subtle);
+      opacity: 0;
+      transform: translateX(14px);
+      transition: opacity 520ms var(--ease-spring), transform 520ms var(--ease-spring), background-color 220ms var(--ease-spring);
     }
+    .compare-table.is-visible .compare-row { opacity: 1; transform: none; }
+    .compare-table.is-visible .compare-row:nth-child(1) { transition-delay: 60ms; }
+    .compare-table.is-visible .compare-row:nth-child(2) { transition-delay: 140ms; }
+    .compare-table.is-visible .compare-row:nth-child(3) { transition-delay: 220ms; }
+    .compare-table.is-visible .compare-row:nth-child(4) { transition-delay: 300ms; }
+    .compare-table.is-visible .compare-row:nth-child(5) { transition-delay: 380ms; }
+    .compare-row:not(:first-child):hover { background: rgba(255, 255, 255, 0.05); }
     .compare-row:first-child { border-top: 0; background: rgba(255, 255, 255, 0.10); font-weight: 500; }
     .compare-row > div { padding: 0.95rem 1.125rem; font-size: 0.91rem; }
     .compare-row > div:first-child { font-weight: 500; color: var(--white); }
@@ -915,13 +1144,15 @@
     .footer-brand a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
 
     /* REVEAL SUTIL */
-    .reveal { opacity: 0; transform: translateY(16px); transition: opacity 560ms var(--ease-spring), transform 560ms var(--ease-spring); }
+    .reveal { opacity: 0; transform: translateY(22px) scale(0.985); transition: opacity 640ms var(--ease-spring), transform 640ms var(--ease-spring); }
     .reveal.is-visible { opacity: 1; transform: none; }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
       .reveal { opacity: 1; transform: none; }
+      .score-bar-fill, .ota-bar-fill, .score-card::before, .ota-metric-card::before { transform: scaleX(1) !important; }
+      .ota-chip, .compare-row { opacity: 1 !important; transform: none !important; }
     }
   </style>
 </head>
@@ -1004,7 +1235,7 @@
             <span class="pill-status pill-status--good">Base de confiança real</span>
           </div>
           <p style="color:var(--text-soft);">
-            No Google Maps, a pousada soma <strong>4,7 estrelas em 357 avaliações</strong> e 484 fotos, com hóspedes elogiando a limpeza dos flats de 20 m² com cozinha equipada, a piscina com hidromassagem, a segurança do condomínio fechado, o café da manhã com vista para o mar e a recepção da anfitriã Letícia. O problema não é a entrega — é a vitrine digital.
+            No Google Maps, a pousada soma <strong><span data-count="4.7" data-decimals="1">4,7</span> estrelas em <span data-count="357">357</span> avaliações</strong> e <span data-count="484">484</span> fotos, com hóspedes elogiando a limpeza dos flats de 20 m² com cozinha equipada, a piscina com hidromassagem, a segurança do condomínio fechado, o café da manhã com vista para o mar e a recepção da anfitriã Letícia. O problema não é a entrega — é a vitrine digital.
           </p>
         </div>
 
@@ -1015,11 +1246,11 @@
               <span class="score-label">01 · SEO e Descoberta</span>
               <span class="pill-status pill-status--warn">Crítico</span>
             </div>
-            <div class="score-value">3,5 <small>/ 10</small></div>
+            <div class="score-value"><span data-count="3.5" data-decimals="1">3,5</span> <small>/ 10</small></div>
             <div class="score-bar" aria-hidden="true"><div class="score-bar-fill" style="width:35%;"></div></div>
             <h3>Facilidade de encontrar o site no Google</h3>
             <p>
-              O <code>sitemap.xml</code> atual está contaminado por spam de apostas/cassino, a home não tem título principal (<code>H1</code>), falta marcação de hotelaria para o Google e o carregamento mobile leva <strong>37,1 s (LCP)</strong>. Na busca do Maps por <em>"pousada Praia da Lagoinha Ubatuba"</em>, a pousada não aparece entre os primeiros resultados.
+              O <code>sitemap.xml</code> atual está contaminado por spam de apostas/cassino, a home não tem título principal (<code>H1</code>), falta marcação de hotelaria para o Google e o carregamento mobile leva <strong><span data-count="37.1" data-decimals="1" data-suffix=" s">37,1 s</span> (LCP)</strong>. Na busca do Maps por <em>"pousada Praia da Lagoinha Ubatuba"</em>, a pousada não aparece entre os primeiros resultados.
             </p>
           </article>
 
@@ -1028,7 +1259,7 @@
               <span class="score-label">02 · Reserva no Site</span>
               <span class="pill-status pill-status--warn">Crítico</span>
             </div>
-            <div class="score-value">3,0 <small>/ 10</small></div>
+            <div class="score-value"><span data-count="3.0" data-decimals="1">3,0</span> <small>/ 10</small></div>
             <div class="score-bar" aria-hidden="true"><div class="score-bar-fill" style="width:30%;"></div></div>
             <h3>Clareza das locações e reserva direta</h3>
             <p>
@@ -1041,11 +1272,11 @@
               <span class="score-label">03 · Social Media</span>
               <span class="pill-status pill-status--warn">Melhoria alta</span>
             </div>
-            <div class="score-value">3,5 <small>/ 10</small></div>
+            <div class="score-value"><span data-count="3.5" data-decimals="1">3,5</span> <small>/ 10</small></div>
             <div class="score-bar" aria-hidden="true"><div class="score-bar-fill" style="width:35%;"></div></div>
             <h3>Instagram e padrão de hotelaria</h3>
             <p>
-              Embora tenha <strong>2.854 seguidores</strong>, o perfil <strong>@solardoforte</strong> publicou apenas 2 vezes em 2026, não tem <strong>nenhum Destaque</strong> e mistura artes promocionais carregadas com frases genéricas — não reflete um ambiente de pousada nem mostra como funciona a hospedagem e a qualidade dos quartos.
+              Embora tenha <strong><span data-count="2854">2.854</span> seguidores</strong>, o perfil <strong>@solardoforte</strong> publicou apenas 2 vezes em 2026, não tem <strong>nenhum Destaque</strong> e mistura artes promocionais carregadas com frases genéricas — não reflete um ambiente de pousada nem mostra como funciona a hospedagem e a qualidade dos quartos.
             </p>
           </article>
         </div>
@@ -1122,6 +1353,30 @@
           <p class="section-lead">
             Não faz sentido investir em anúncios levando pessoas para um site lento e confuso. Criar o site novo em <strong>5 dias</strong> é o passo essencial para os anúncios terem relevância e gerarem reservas diretas sem comissão.
           </p>
+        </div>
+
+        <!-- KPIs ANIMADOS: OTAs vs SITE NOVO -->
+        <div class="ota-metrics-grid">
+          <article class="ota-metric-card ota-metric-card--warn reveal">
+            <span class="score-label">Dependência atual</span>
+            <div class="ota-metric-num"><span data-count="6">6</span></div>
+            <div class="ota-bar" aria-hidden="true"><div class="ota-bar-fill" style="width:68%;"></div></div>
+            <p class="ota-metric-desc">OTAs e comparadores exibindo a pousada hoje na internet</p>
+          </article>
+
+          <article class="ota-metric-card ota-metric-card--warn reveal">
+            <span class="score-label">Velocidade mobile atual</span>
+            <div class="ota-metric-num"><span data-count="37.1" data-decimals="1" data-suffix=" s">37,1 s</span></div>
+            <div class="ota-bar" aria-hidden="true"><div class="ota-bar-fill" style="width:92%;"></div></div>
+            <p class="ota-metric-desc">Tempo de carregamento principal (LCP) no celular medido em 14/12/2026</p>
+          </article>
+
+          <article class="ota-metric-card reveal">
+            <span class="score-label">Entrega do site novo</span>
+            <div class="ota-metric-num"><span data-count="5" data-suffix=" dias">5 dias</span></div>
+            <div class="ota-bar" aria-hidden="true"><div class="ota-bar-fill" style="width:100%;"></div></div>
+            <p class="ota-metric-desc">Prazo estimado para colocar o site novo no ar pronto para anúncios</p>
+          </article>
         </div>
 
         <div class="ota-panel">
@@ -1553,6 +1808,40 @@
 
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const reveals = document.querySelectorAll(".reveal");
+
+    function animateCounter(el) {
+      if (el.dataset.animated === "1") return;
+      el.dataset.animated = "1";
+      const target = parseFloat(el.dataset.count);
+      const decimals = parseInt(el.dataset.decimals || "0", 10);
+      const suffix = el.dataset.suffix || "";
+      if (Number.isNaN(target)) return;
+
+      const duration = 1300;
+      const start = performance.now();
+      const formatVal = (val) => val.toLocaleString("pt-BR", {
+        minimumFractionDigits: decimals,
+        maximumFractionDigits: decimals
+      }) + suffix;
+
+      function tick(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = target * eased;
+        el.textContent = formatVal(progress < 1 ? current : target);
+        if (progress < 1) {
+          requestAnimationFrame(tick);
+        }
+      }
+      requestAnimationFrame(tick);
+    }
+
+    function triggerCountersIn(container) {
+      if (!container) return;
+      if (container.hasAttribute("data-count")) animateCounter(container);
+      container.querySelectorAll("[data-count]").forEach(animateCounter);
+    }
+
     if (prefersReduced || !("IntersectionObserver" in window)) {
       reveals.forEach((el) => el.classList.add("is-visible"));
     } else {
@@ -1560,10 +1849,11 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
+            triggerCountersIn(entry.target);
             revObs.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.1 });
+      }, { threshold: 0.12 });
       reveals.forEach((el) => revObs.observe(el));
     }
   </script>
