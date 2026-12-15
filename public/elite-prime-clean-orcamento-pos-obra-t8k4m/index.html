@@ -2643,16 +2643,21 @@
           videoToggle.setAttribute('aria-pressed', 'true');
           videoLabel.textContent = 'Reproduzir vídeo';
         } else {
-          const startVideo = () => {
-            setTimeout(() => {
-              heroVideo.muted = true;
-              heroVideo.play().catch(() => {});
-            }, 1200);
+          let videoStarted = false;
+          const playOnce = () => {
+            if (videoStarted) return;
+            videoStarted = true;
+            heroVideo.muted = true;
+            heroVideo.play().catch(() => {});
           };
+          const armTimer = () => setTimeout(playOnce, 3200);
+          window.addEventListener('pointerdown', playOnce, { once: true, passive: true });
+          window.addEventListener('touchstart', playOnce, { once: true, passive: true });
+          window.addEventListener('scroll', playOnce, { once: true, passive: true });
           if (document.readyState === 'complete') {
-            startVideo();
+            armTimer();
           } else {
-            window.addEventListener('load', startVideo, { once: true });
+            window.addEventListener('load', armTimer, { once: true });
           }
         }
         videoToggle.addEventListener('click', () => {
