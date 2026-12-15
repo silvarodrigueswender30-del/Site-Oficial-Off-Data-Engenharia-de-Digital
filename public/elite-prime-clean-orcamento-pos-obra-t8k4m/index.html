@@ -379,14 +379,14 @@
       .brand img { width: 148px; height: 148px; }
     }
 
-    /* Hero with Elite Prime Home Video */
+    /* Hero with Elite Prime Home Video (Vídeo limpo e visível; CSS focado só no H1/Subtítulo) */
     .hero {
       position: relative;
-      min-height: min(100svh, 900px);
+      min-height: clamp(560px, 86svh, 840px);
       display: flex;
       align-items: flex-end;
       padding-top: 112px;
-      padding-bottom: clamp(2.75rem, 5vw, 4.5rem);
+      padding-bottom: clamp(2.25rem, 4.5vw, 3.75rem);
       color: #FFFFFF;
       background-color: #071122;
       overflow: hidden;
@@ -409,9 +409,14 @@
     .hero-overlay {
       position: absolute;
       inset: 0;
-      background:
-        linear-gradient(180deg, rgba(2, 8, 23, 0.54) 0%, rgba(2, 8, 23, 0.34) 38%, rgba(2, 8, 23, 0.84) 100%),
-        linear-gradient(95deg, rgba(2, 8, 23, 0.86) 0%, rgba(2, 8, 23, 0.58) 54%, rgba(2, 8, 23, 0.25) 100%);
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(2, 8, 23, 0.36) 0%,
+        rgba(2, 8, 23, 0.02) 22%,
+        rgba(2, 8, 23, 0.04) 76%,
+        rgba(2, 8, 23, 0.40) 100%
+      );
     }
 
     .hero-inner {
@@ -420,26 +425,20 @@
       width: 100%;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.25fr) minmax(290px, 0.75fr);
-      gap: 2rem;
-      align-items: end;
-    }
-
-    .hero-card {
-      background: rgba(6, 16, 36, 0.78);
+    .hero-headline-box {
+      max-width: 640px;
+      background: rgba(4, 12, 28, 0.72);
       border: 1px solid rgba(255, 255, 255, 0.18);
-      border-radius: var(--radius-xl);
-      padding: clamp(1.5rem, 3.2vw, 2.5rem);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+      border-radius: 22px;
+      padding: clamp(1.15rem, 2.5vw, 1.8rem) clamp(1.25rem, 2.8vw, 2rem);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.32);
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.1vw, 3.35rem);
+      font-size: clamp(1.85rem, 3.6vw, 2.95rem);
       font-weight: 600;
       color: #FFFFFF;
-      margin-bottom: 1rem;
+      margin-bottom: 0.7rem;
     }
 
     .hero h1 .accent-orange {
@@ -447,83 +446,10 @@
     }
 
     .hero-sub {
-      font-size: clamp(1rem, 1.3vw, 1.12rem);
-      color: rgba(255, 255, 255, 0.88);
-      max-width: 60ch;
-      margin-bottom: 1.5rem;
-    }
-
-    .hero-meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 1.65rem;
-    }
-
-    .meta-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.42rem 0.85rem;
-      border-radius: 9999px;
-      background: rgba(255, 255, 255, 0.11);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      font-size: 0.84rem;
-      font-weight: 500;
-      color: rgba(255, 255, 255, 0.94);
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.8rem;
-      align-items: center;
-    }
-
-    .hero-kpis {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.85rem;
-    }
-
-    .kpi-tile {
-      background: rgba(11, 24, 48, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.20);
-      border-radius: var(--radius-md);
-      padding: 1.1rem 1.15rem;
-      transition: transform 240ms var(--ease-out), border-color 240ms ease;
-    }
-
-    @media (hover: hover) and (pointer: fine) {
-      .kpi-tile:hover {
-        transform: translateY(-3px);
-        border-color: rgba(143, 221, 255, 0.55);
-      }
-    }
-
-    .kpi-label {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--cyan-light);
-      margin-bottom: 0.25rem;
-    }
-
-    .kpi-value {
-      font-family: var(--font-display);
-      font-size: clamp(1.65rem, 2.5vw, 2.15rem);
-      font-weight: 700;
-      color: #FFFFFF;
-      font-variant-numeric: tabular-nums;
-      line-height: 1.1;
-      margin-bottom: 0.25rem;
-    }
-
-    .kpi-note {
-      font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.82);
-      line-height: 1.35;
+      font-size: clamp(0.96rem, 1.25vw, 1.08rem);
+      color: rgba(255, 255, 255, 0.90);
+      max-width: 56ch;
+      margin-bottom: 0;
     }
 
     .video-toggle {
@@ -537,7 +463,7 @@
       min-height: 44px;
       padding: 0.5rem 0.9rem;
       border-radius: 9999px;
-      background: rgba(2, 8, 23, 0.80);
+      background: rgba(2, 8, 23, 0.76);
       border: 1px solid rgba(255, 255, 255, 0.26);
       color: #FFFFFF;
       font-size: 0.78rem;
@@ -546,17 +472,318 @@
 
     @media (max-width: 980px) {
       .hero {
-        min-height: auto;
-        padding-top: 98px;
+        min-height: 76svh;
+        padding-top: 96px;
         padding-bottom: 4.5rem;
       }
-      .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 1.2rem;
+      .hero-headline-box {
+        max-width: 100%;
       }
-      .hero-actions .btn {
-        width: 100%;
+    }
+
+    /* Resumo da Obra (Seção logo abaixo da Hero) */
+    .resumo-section {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding-block: clamp(3rem, 5.5vw, 4.75rem);
+    }
+
+    .resumo-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: clamp(1.5rem, 3.5vw, 2.5rem);
+      align-items: center;
+    }
+
+    @media (max-width: 960px) {
+      .resumo-grid { grid-template-columns: 1fr; }
+    }
+
+    .resumo-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-block: 1.15rem 1.45rem;
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.45rem 0.88rem;
+      border-radius: 9999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--ink-2);
+    }
+
+    .resumo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    @media (max-width: 640px) {
+      .resumo-actions .btn { width: 100%; }
+    }
+
+    .resumo-kpis {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+
+    .kpi-tile {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.2rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 240ms var(--ease-out), border-color 240ms ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .kpi-tile:hover {
+        transform: translateY(-3px);
+        border-color: rgba(240, 123, 58, 0.42);
       }
+    }
+
+    .kpi-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--cyan-text);
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-value {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+      font-weight: 700;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.1;
+      margin-bottom: 0.25rem;
+    }
+
+    .kpi-note {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    /* Seção Maquete 3D Interativa 360° (Sculta + Three.js + Pinos com Fade) */
+    .maquete-controls {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-bottom: 1.15rem;
+    }
+
+    @media (max-width: 1024px) {
+      .maquete-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 560px) {
+      .maquete-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    .m3d-btn {
+      min-height: 44px;
+      padding: 0.48rem 0.65rem;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      text-align: center;
+      transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 160ms var(--ease-out);
+    }
+
+    .m3d-btn:active { transform: scale(0.97); }
+
+    .m3d-btn.is-active {
+      background: var(--orange);
+      color: #090D16;
+      border-color: var(--orange);
+      font-weight: 700;
+    }
+
+    .m3d-btn--alt.is-active {
+      background: var(--cyan);
+      color: #020817;
+      border-color: var(--cyan);
+    }
+
+    .viewer3d-wrap {
+      position: relative;
+      height: clamp(380px, 56vw, 560px);
+      border-radius: var(--radius-xl);
+      background: radial-gradient(circle at 50% 42%, #132544 0%, #071122 65%, #040914 100%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      overflow: hidden;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.42);
+    }
+
+    .viewer3d-fallback {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.92;
+      transition: opacity 420ms var(--ease-out);
+      pointer-events: none;
+    }
+
+    .viewer3d-wrap[data-loaded="1"] .viewer3d-fallback {
+      opacity: 0;
+    }
+
+    #viewer3dCanvasHost {
+      position: absolute;
+      inset: 0;
+      touch-action: none;
+      cursor: grab;
+    }
+
+    #viewer3dCanvasHost:active { cursor: grabbing; }
+
+    .pins-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 4;
+    }
+
+    .pin-3d {
+      position: absolute;
+      left: 0;
+      top: 0;
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      min-height: 40px;
+      padding: 0.34rem 0.68rem 0.34rem 0.38rem;
+      border-radius: 9999px;
+      background: rgba(7, 17, 34, 0.88);
+      border: 1px solid rgba(143, 221, 255, 0.45);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.38);
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 0;
+      transition: opacity 320ms var(--ease-out), transform 320ms var(--ease-out), background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .pin-3d.is-front {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .pin-3d.is-back {
+      opacity: 0.24;
+      transform: translate(-50%, -50%) scale(0.88);
+    }
+
+    .pin-3d.is-dimmed {
+      opacity: 0.12 !important;
+      transform: translate(-50%, -50%) scale(0.84);
+      pointer-events: none;
+    }
+
+    .pin-3d.is-selected {
+      opacity: 1 !important;
+      background: var(--orange);
+      color: #090D16;
+      border-color: #FFFFFF;
+      transform: translate(-50%, -50%) scale(1.06);
+      z-index: 8;
+    }
+
+    .pin-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--cyan);
+      color: #020817;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .pin-3d.is-selected .pin-num {
+      background: #090D16;
+      color: #FFFFFF;
+    }
+
+    @media (max-width: 640px) {
+      .pin-label-txt { display: none; }
+      .pin-3d { padding: 0.25rem; min-width: 44px; min-height: 44px; justify-content: center; }
+    }
+
+    .viewer-hud {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.38rem 0.8rem;
+      border-radius: 9999px;
+      background: rgba(2, 8, 23, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.76rem;
+      color: rgba(255, 255, 255, 0.86);
+      pointer-events: none;
+    }
+
+    .pin-detail-card {
+      margin-top: 1rem;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 1.25rem 1.45rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem 1.5rem;
+    }
+
+    .pin-detail-meta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--cyan-light);
+      margin-bottom: 0.25rem;
+    }
+
+    .pin-detail-card h3 {
+      font-size: 1.18rem;
+      color: #FFFFFF;
+      margin-bottom: 0.35rem;
+    }
+
+    .pin-detail-card p {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 68ch;
     }
 
     /* Section 2: Property & Blueprint Split */
@@ -1823,12 +2050,12 @@
         </a>
 
         <div class="nav-links">
+          <a href="#resumo-obra">Resumo</a>
+          <a href="#maquete3d">Planta 3D</a>
           <a href="#imovel">O Imóvel</a>
-          <a href="#protocolo">Protocolo Técnico</a>
-          <a href="#engenharia">Engenharia</a>
+          <a href="#protocolo">Protocolo</a>
           <a href="#cronograma">Cronograma</a>
           <a href="#investimento">Investimento</a>
-          <a href="#duvidas">Dúvidas</a>
         </div>
 
         <div class="nav-actions">
@@ -1842,12 +2069,12 @@
       </nav>
 
       <div class="mobile-drawer" id="mobileDrawer">
+        <a href="#resumo-obra">Resumo da Operação</a>
+        <a href="#maquete3d">Planta Baixa 3D (360°)</a>
         <a href="#imovel">O Imóvel (Planta &amp; Fachada)</a>
         <a href="#protocolo">Protocolo Técnico por Superfície</a>
-        <a href="#engenharia">Engenharia &amp; Equipamentos</a>
         <a href="#cronograma">Cronograma 18 a 24/12</a>
         <a href="#investimento">Investimento &amp; Pagamento</a>
-        <a href="#duvidas">Dúvidas Frequentes</a>
         <a class="btn btn--orange" href="https://wa.me/5512997457768?text=Ol%C3%A1%2C%20equipe%20Elite%20Prime%20Clean!%20Gostaria%20de%20aprovar%20o%20or%C3%A7amento%20da%20Casa%20da%20Fam%C3%ADlia%20Tchalian%20na%20Praia%20do%20L%C3%A1zaro." target="_blank" rel="noopener noreferrer">
           Aprovar Orçamento no WhatsApp
         </a>
@@ -1856,7 +2083,7 @@
   </header>
 
   <main id="topo">
-    <!-- 1. HERO COM VÍDEO REAL DA HOME ELITE PRIME CLEAN -->
+    <!-- 1. HERO CINEMATOGRÁFICO (VÍDEO BEM VISÍVEL · CSS FOCADO SÓ NO H1 E SUBTÍTULO) -->
     <section class="hero" aria-label="Apresentação do orçamento de limpeza pós-obra">
       <div class="hero-media">
         <video id="heroVideo" class="hero-video" muted loop playsinline preload="none" poster="assets/hero-poster.webp">
@@ -1867,42 +2094,60 @@
       </div>
 
       <div class="container hero-inner">
-        <div class="hero-grid">
-          <div class="hero-card">
+        <div class="hero-headline-box">
+          <h1>
+            Limpeza Pós-Obra de Alto Padrão para a
+            <span class="accent-orange">Residência Família Tchalian</span>
+          </h1>
+          <p class="hero-sub">
+            Engenharia de superfícies na Praia do Lázaro, Ubatuba — casa entregue impecável em 24/12/2026, pronta para o Natal e Ano Novo.
+          </p>
+        </div>
+      </div>
+
+      <button type="button" class="video-toggle" id="videoToggle" aria-pressed="false" aria-label="Pausar vídeo de fundo">
+        <span id="videoToggleLabel">Pausar vídeo</span>
+      </button>
+    </section>
+
+    <!-- 2. RESUMO EXECUTIVO DA OBRA (INFORMAÇÕES MOVIDAS DA HERO) -->
+    <section id="resumo-obra" class="resumo-section">
+      <div class="container">
+        <div class="resumo-grid">
+          <div class="rev">
             <span class="eyebrow">
               <span class="eyebrow-dot" aria-hidden="true"></span>
               Orçamento Exclusivo · Praia do Lázaro, Ubatuba
             </span>
-            <h1>
-              Limpeza Pós-Obra de Alto Padrão para a
-              <span class="accent-orange">Residência Família Tchalian</span>
-            </h1>
-            <p class="hero-sub">
-              Planejamento completo de engenharia de superfícies baseado na planta civil do imóvel (Rua Onix) e no estágio atual da obra — para vocês saírem de São Paulo e encontrarem a casa pronta, higienizada e segura para o Natal e Ano Novo.
+            <h2 class="section-title" style="font-size:clamp(1.65rem, 3vw, 2.35rem);">
+              Planejamento completo para vocês chegarem de São Paulo e encontrarem a casa pronta
+            </h2>
+            <p class="section-lead">
+              Estruturamos toda a operação diretamente sobre a planta civil do imóvel (Rua Onix · Chahinian Arquitetura) e a foto atual da fachada, cobrindo áreas internas, móveis planejados, piscina, calçada e jardim.
             </p>
 
-            <div class="hero-meta-row">
+            <div class="resumo-meta-row">
               <span class="meta-chip">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8FDDFF" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#007BB5" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
                 Início 18/12/2026 · Entrega 24/12/2026
               </span>
               <span class="meta-chip">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FF9457" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D65E22" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 Equipe Especializada Dedicada
               </span>
             </div>
 
-            <div class="hero-actions">
+            <div class="resumo-actions">
               <a class="btn btn--orange" href="#investimento">
                 Ver Investimento e Condições
               </a>
-              <a class="btn btn--glass" href="#protocolo">
-                Explorar Protocolo Técnico
+              <a class="btn btn--outline-dark" href="#maquete3d">
+                Explorar Planta 3D 360°
               </a>
             </div>
           </div>
 
-          <div class="hero-kpis" aria-label="Resumo quantitativo da residência pela planta civil">
+          <div class="resumo-kpis rev" style="--d:80ms" aria-label="Resumo quantitativo da residência pela planta civil">
             <div class="kpi-tile">
               <div class="kpi-label">Escala do Imóvel</div>
               <div class="kpi-value" data-count="3" data-decimals="0">3</div>
@@ -1926,13 +2171,47 @@
           </div>
         </div>
       </div>
-
-      <button type="button" class="video-toggle" id="videoToggle" aria-pressed="false" aria-label="Pausar vídeo de fundo">
-        <span id="videoToggleLabel">Pausar vídeo</span>
-      </button>
     </section>
 
-    <!-- 2. LEITURA TÉCNICA DA RESIDÊNCIA (FOTO REAL + PLANTA EM 3 PAVIMENTOS) -->
+    <!-- 3. MAQUETE 3D INTERATIVA 360° DA PLANTA BAIXA (SCULTA 3D + THREE.JS + PINOS COM FADE) -->
+    <section id="maquete3d" class="section section--dark" aria-label="Maquete 3D 360 graus da planta baixa">
+      <div class="container">
+        <div class="section-head rev">
+          <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Maquete 3D Interativa · Planta Civil R06</span>
+          <h2 class="section-title">Gire a planta baixa em 360° e veja onde nossa equipe vai atuar</h2>
+          <p class="section-lead">
+            Arraste para girar a residência em 360°, use a rolagem ou pinça para aproximar, alterne entre os pavimentos ou clique nos pinos numerados para inspecionar o serviço em cada frente.
+          </p>
+        </div>
+
+        <div class="maquete-controls rev" role="group" aria-label="Controles da maquete 3D por pavimento">
+          <button type="button" class="m3d-btn is-active" data-m3d-floor="all">Casa Completa</button>
+          <button type="button" class="m3d-btn" data-m3d-floor="terreo">Térreo &amp; Piscina</button>
+          <button type="button" class="m3d-btn" data-m3d-floor="pav1">1º Pav. · 5 Suítes</button>
+          <button type="button" class="m3d-btn" data-m3d-floor="terraco">Terraço · Deck Oak</button>
+          <button type="button" class="m3d-btn m3d-btn--alt" id="btnExplode3d" aria-pressed="false">Vista Explodida</button>
+          <button type="button" class="m3d-btn" id="btnReset3d">Resetar 360°</button>
+        </div>
+
+        <div class="viewer3d-wrap rev" id="viewer3dStage" data-loaded="0">
+          <img src="assets/preview-3d-sculta.webp" alt="Pré-visualização 3D isométrica da Casa Família Tchalian na Praia do Lázaro" class="viewer3d-fallback" width="1200" height="1200" loading="lazy" />
+          <div id="viewer3dCanvasHost" role="region" aria-label="Visualizador 3D interativo da planta baixa"></div>
+          <div class="pins-layer" id="pins3dLayer"></div>
+          <div class="viewer-hud">Arraste para girar 360° · Toque nos pinos</div>
+        </div>
+
+        <div class="pin-detail-card rev" id="pinDetailCard">
+          <div>
+            <div class="pin-detail-meta" id="pinDetailMeta">Pino 01 · Térreo &amp; Área Externa</div>
+            <h3 id="pinDetailTitle">Muro de Pedra Moledo, Calçada e Terreno</h3>
+            <p id="pinDetailDesc">Recolhimento a seco das lonas e restos de obra visíveis na entrada, proteção prévia do jardim e hidrojateamento com pressão regulada no muro de pedra natural e calçada.</p>
+          </div>
+          <a href="#protocolo" class="btn btn--orange">Ver protocolo desta frente</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LEITURA TÉCNICA DA RESIDÊNCIA (FOTO REAL + PLANTA EM 3 PAVIMENTOS) -->
     <section id="imovel" class="section">
       <div class="container">
         <div class="section-head rev">
@@ -2866,6 +3145,342 @@
 
         if (engEl) popIo.observe(engEl);
         if (duvEl) popIo.observe(duvEl);
+      }
+    })();
+  </script>
+
+  <script type="module">
+    (function () {
+      const stage = document.getElementById('viewer3dStage');
+      const host = document.getElementById('viewer3dCanvasHost');
+      const pinsLayer = document.getElementById('pins3dLayer');
+      if (!stage || !host || !pinsLayer) return;
+
+      const PINS_DATA = [
+        {
+          id: 'pin1', num: '01', floor: 'terreo',
+          pos: [-14.2, 1.8, 0.2], norm: [-1, 0.25, 0],
+          label: 'Muro Pedra & Calçada',
+          meta: 'Pino 01 · Térreo & Área Externa',
+          title: 'Muro de Pedra Moledo, Calçada e Terreno',
+          desc: 'Recolhimento a seco das lonas e restos de obra visíveis na entrada, proteção prévia do jardim e hidrojateamento com pressão regulada no muro de pedra natural e calçada.'
+        },
+        {
+          id: 'pin2', num: '02', floor: 'terreo',
+          pos: [-10.0, 2.2, -1.9], norm: [-0.55, 0.45, -0.7],
+          label: 'Piscina & Área Gourmet',
+          meta: 'Pino 02 · Térreo & Lazer',
+          title: 'Piscina com Prainha, Churrasqueira e Bancada',
+          desc: 'Limpeza fina das bordas da piscina e área rasa sem contaminar a água, mais remoção de pó de cimento e tratamento da bancada de concreto da área gourmet.'
+        },
+        {
+          id: 'pin3', num: '03', floor: 'terreo',
+          pos: [-4.9, 3.2, -2.5], norm: [-0.4, 0.2, -0.9],
+          label: 'Estar/Jantar & Vidros',
+          meta: 'Pino 03 · Térreo Interno',
+          title: 'Sala de Estar/Jantar e Grandes Panos de Vidro',
+          desc: 'Aspiração industrial HEPA prévia em toda a área social e raspagem segura em ângulo 45° sob lubrificação neutra nos amplos painéis envidraçados e trilhos.'
+        },
+        {
+          id: 'pin4', num: '04', floor: 'terreo',
+          pos: [10.5, 2.8, 2.2], norm: [0.55, 0.25, 0.8],
+          label: 'Cozinha, Serviço & Jardim',
+          meta: 'Pino 04 · Térreo & Fundos',
+          title: 'Cozinha, Quarto Funcionários, WC 01 e Áreas Verdes',
+          desc: 'Higienização completa de cozinha, depósito e área de funcionários aliada à cobertura protetora das áreas verdes/permeáveis durante toda a lavagem.'
+        },
+        {
+          id: 'pin5', num: '05', floor: 'pav1',
+          pos: [-9.8, 6.4, 2.2], norm: [-0.75, 0.25, 0.6],
+          label: '5 Suítes & Brises Madeira',
+          meta: 'Pino 05 · 1º Pavimento (+4,81)',
+          title: '5 Suítes, Concreto Aparente e Brises Ripados',
+          desc: 'Limpeza de porcelanatos, empenas de concreto aparente sem produtos agressivos, armários planejados com microfibra pH neutro e cuidado especial nos brises de madeira.'
+        },
+        {
+          id: 'pin6', num: '06', floor: 'pav1',
+          pos: [2.2, 6.2, 3.6], norm: [0, 0.35, 0.94],
+          label: '5 WCs & Metais Nobres',
+          meta: 'Pino 06 · 1º Pavimento (WCs 3 a 7 PNE)',
+          title: '5 Banheiros, Nichos, Bancadas e Metais Monocomando',
+          desc: 'Assepsia de louças, bancos, nichos e penteadeiras com limpeza de metais apenas com detergente neutro (zero abrasivos) e conferência de ralos e arejadores.'
+        },
+        {
+          id: 'pin7', num: '07', floor: 'all',
+          pos: [6.4, 7.2, 1.2], norm: [0.25, 0.85, 0.45],
+          label: 'Elevador Montele (3 Paradas)',
+          meta: 'Pino 07 · Circulação Vertical',
+          title: 'Elevador Privativo Montele (1,50 × 1,60 m) & Escada',
+          desc: 'Aspiração fina de soleiras e trilhos nas 3 paradas (Térreo, 1º Pavimento e Terraço) e higienização segura de cabine, painéis, botões e espelhos.'
+        },
+        {
+          id: 'pin8', num: '08', floor: 'terraco',
+          pos: [2.0, 8.6, 0.6], norm: [0, 0.95, -0.3],
+          label: 'Terraço Deck Oak & Claraboias',
+          meta: 'Pino 08 · Cobertura & Terraço (+7,97)',
+          title: 'Deck Linho Green Shield Cor Oak, Lavanderia e 5 Claraboias',
+          desc: 'Lavagem controlada sem encharcamento para preservar o Deck Oak, higienização de lavanderia/lavabo superior e limpeza translúcida das 5 claraboias zenitais.'
+        }
+      ];
+
+      let activeFloor = 'all';
+      let exploded = false;
+      let selectedPinId = 'pin1';
+      let initialized = false;
+      let threeReady = false;
+
+      const detailMeta = document.getElementById('pinDetailMeta');
+      const detailTitle = document.getElementById('pinDetailTitle');
+      const detailDesc = document.getElementById('pinDetailDesc');
+
+      // Render interactive pin DOM buttons once
+      const pinEls = PINS_DATA.map(pin => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pin-3d is-front' + (pin.id === selectedPinId ? ' is-selected' : '');
+        btn.dataset.pinId = pin.id;
+        btn.innerHTML = `<span class="pin-num">${pin.num}</span><span class="pin-label-txt">${pin.label}</span>`;
+        btn.addEventListener('click', () => {
+          selectedPinId = pin.id;
+          pinEls.forEach(({ el, data }) => el.classList.toggle('is-selected', data.id === selectedPinId));
+          if (detailMeta) detailMeta.textContent = pin.meta;
+          if (detailTitle) detailTitle.textContent = pin.title;
+          if (detailDesc) detailDesc.textContent = pin.desc;
+        });
+        pinsLayer.appendChild(btn);
+        return { el: btn, data: pin };
+      });
+
+      async function init3D() {
+        if (initialized) return;
+        initialized = true;
+        try {
+          const [THREE, { OrbitControls }, { GLTFLoader }] = await Promise.all([
+            import('https://esm.sh/three@0.170.0'),
+            import('https://esm.sh/three@0.170.0/examples/jsm/controls/OrbitControls.js'),
+            import('https://esm.sh/three@0.170.0/examples/jsm/loaders/GLTFLoader.js')
+          ]);
+
+          const scene = new THREE.Scene();
+          const w = host.clientWidth || 960;
+          const h = host.clientHeight || 520;
+          const camera = new THREE.PerspectiveCamera(42, w / h, 0.2, 180);
+          const defaultCam = () => (host.clientWidth < 640 ? [-34, 20, -32] : [-28, 17.5, -27]);
+          camera.position.set(...defaultCam());
+
+          const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+          renderer.setSize(w, h);
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.15;
+          host.appendChild(renderer.domElement);
+
+          const controls = new OrbitControls(camera, renderer.domElement);
+          controls.enableDamping = true;
+          controls.dampingFactor = 0.06;
+          controls.target.set(0, 4.2, 0);
+          controls.minDistance = 12;
+          controls.maxDistance = 54;
+          controls.maxPolarAngle = Math.PI * 0.48;
+          controls.autoRotate = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          controls.autoRotateSpeed = 0.45;
+          controls.addEventListener('start', () => { controls.autoRotate = false; });
+
+          const hemi = new THREE.HemisphereLight(0xE8F4FF, 0x1A2942, 1.35);
+          scene.add(hemi);
+          const dir = new THREE.DirectionalLight(0xFFF6EC, 1.75);
+          dir.position.set(-22, 32, -18);
+          scene.add(dir);
+          const rim = new THREE.DirectionalLight(0x52C8FF, 0.85);
+          rim.position.set(24, 18, 22);
+          scene.add(rim);
+
+          const grid = new THREE.GridHelper(46, 23, 0x3DC3FF, 0x1A2C4A);
+          grid.position.y = 0;
+          grid.material.opacity = 0.28;
+          grid.material.transparent = true;
+          scene.add(grid);
+
+          const loader = new GLTFLoader();
+          const gltf = await loader.loadAsync('assets/casa-tchalian-3d.glb');
+          const model = gltf.scene;
+
+          // Sculta exports native glTF 2.0 Y-up: (X, Z_sculta, -Y_sculta)
+          model.updateMatrixWorld(true);
+          const normBox = new THREE.Box3().setFromObject(model);
+          const center = normBox.getCenter(new THREE.Vector3());
+          model.position.set(-center.x, -normBox.min.y, -center.z);
+          scene.add(model);
+
+          // Group direct scene nodes for floor isolation & exploded view (avoids double-moving parent+child)
+          const groups = { externo: [], terreo: [], pav1: [], terraco: [], nucleo: [] };
+          model.children.forEach(obj => {
+            const n = (obj.name || '').toLowerCase();
+            if (n.startsWith('externo_')) groups.externo.push(obj);
+            else if (n.startsWith('terreo_')) groups.terreo.push(obj);
+            else if (n.startsWith('pav1_')) groups.pav1.push(obj);
+            else if (n.startsWith('terraco_')) groups.terraco.push(obj);
+            else if (n.startsWith('nucleo_')) groups.nucleo.push(obj);
+          });
+
+          Object.values(groups).flat().forEach(obj => {
+            obj.userData.baseY = obj.position.y;
+            obj.userData.baseZ = obj.position.z;
+          });
+
+          const targetOffsets = { externo: 0, terreo: 0, pav1: 0, terraco: 0, nucleo: 0 };
+
+          function applyFloorState() {
+            targetOffsets.pav1 = exploded ? 3.8 : 0;
+            targetOffsets.terraco = exploded ? 7.6 : 0;
+
+            ['externo', 'terreo', 'pav1', 'terraco', 'nucleo'].forEach(g => {
+              const show =
+                activeFloor === 'all' ||
+                g === 'nucleo' ||
+                (activeFloor === 'terreo' && (g === 'terreo' || g === 'externo')) ||
+                activeFloor === g;
+              groups[g].forEach(obj => {
+                obj.visible = show;
+              });
+            });
+            controls.target.set(0, exploded ? 6.4 : 4.2, 0);
+          }
+
+          document.querySelectorAll('[data-m3d-floor]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              activeFloor = btn.dataset.m3dFloor;
+              document.querySelectorAll('[data-m3d-floor]').forEach(b => b.classList.toggle('is-active', b === btn));
+              controls.autoRotate = false;
+              if (activeFloor === 'terreo') camera.position.set(-24, 10, -20);
+              else if (activeFloor === 'pav1') camera.position.set(-25, 14, 19);
+              else if (activeFloor === 'terraco') camera.position.set(-21, 18, -17);
+              else camera.position.set(...defaultCam());
+              applyFloorState();
+            });
+          });
+
+          const btnExplode = document.getElementById('btnExplode3d');
+          if (btnExplode) {
+            btnExplode.addEventListener('click', () => {
+              controls.autoRotate = false;
+              exploded = !exploded;
+              btnExplode.classList.toggle('is-active', exploded);
+              btnExplode.setAttribute('aria-pressed', String(exploded));
+              applyFloorState();
+            });
+          }
+
+          pinEls.forEach(({ el }) => {
+            el.addEventListener('mouseenter', () => { controls.autoRotate = false; });
+          });
+
+          const btnReset = document.getElementById('btnReset3d');
+          if (btnReset) {
+            btnReset.addEventListener('click', () => {
+              activeFloor = 'all';
+              exploded = false;
+              document.querySelectorAll('[data-m3d-floor]').forEach(b => b.classList.toggle('is-active', b.dataset.m3dFloor === 'all'));
+              if (btnExplode) {
+                btnExplode.classList.remove('is-active');
+                btnExplode.setAttribute('aria-pressed', 'false');
+              }
+              camera.position.set(...defaultCam());
+              controls.target.set(0, 4.2, 0);
+              applyFloorState();
+            });
+          }
+
+          // Map Sculta (x, z_height, y_width) -> native glTF Y-up (x, z_height, -y_width)
+          function getPinWorldPos(pin) {
+            const [sx, sz, sy] = pin.pos;
+            let extraY = 0;
+            if (exploded && pin.floor === 'pav1') extraY = 3.8;
+            if (exploded && pin.floor === 'terraco') extraY = 7.6;
+            const px = sx - center.x;
+            const py = sz - normBox.min.y + extraY;
+            const pz = -sy - center.z;
+            return new THREE.Vector3(px, py, pz);
+          }
+
+          function updatePins() {
+            const width = host.clientWidth;
+            const height = host.clientHeight;
+            const camPos = camera.position;
+
+            pinEls.forEach(({ el, data }) => {
+              const world = getPinWorldPos(data);
+              const proj = world.clone().project(camera);
+              const x = (proj.x * 0.5 + 0.5) * width;
+              const y = (-proj.y * 0.5 + 0.5) * height;
+              el.style.left = `${x}px`;
+              el.style.top = `${y}px`;
+
+              const floorMatch = activeFloor === 'all' || data.floor === 'all' || data.floor === activeFloor;
+              el.classList.toggle('is-dimmed', !floorMatch);
+
+              const nVec = new THREE.Vector3(data.norm[0], data.norm[1], -data.norm[2]).normalize();
+              const toCam = camPos.clone().sub(world).normalize();
+              const facing = nVec.dot(toCam) > -0.15;
+              el.classList.toggle('is-front', facing && proj.z < 1);
+              el.classList.toggle('is-back', !facing || proj.z >= 1);
+            });
+          }
+
+          window.addEventListener('resize', () => {
+            const nw = host.clientWidth;
+            const nh = host.clientHeight;
+            if (!nw || !nh) return;
+            camera.aspect = nw / nh;
+            camera.updateProjectionMatrix();
+            renderer.setSize(nw, nh);
+          });
+
+          stage.dataset.loaded = '1';
+          threeReady = true;
+
+          function animate() {
+            requestAnimationFrame(animate);
+            ['pav1', 'terraco'].forEach(g => {
+              const off = targetOffsets[g];
+              groups[g].forEach(obj => {
+                obj.position.y += (obj.userData.baseY + off - obj.position.y) * 0.1;
+              });
+            });
+            controls.update();
+            renderer.render(scene, camera);
+            updatePins();
+          }
+          animate();
+        } catch (err) {
+          stage.dataset.loaded = '0';
+        }
+      }
+
+      // Lazy load Three.js only after page load & when section approaches viewport (protects LCP/TBT)
+      let armed = false;
+      const armObserver = () => {
+        if (armed) return;
+        armed = true;
+        const io3d = new IntersectionObserver((entries) => {
+          if (entries.some(e => e.isIntersecting)) {
+            io3d.disconnect();
+            init3D();
+          }
+        }, { rootMargin: '300px' });
+        io3d.observe(stage);
+      };
+
+      window.addEventListener('scroll', () => {
+        if (!threeReady && stage.getBoundingClientRect().top < window.innerHeight + 350) {
+          init3D();
+        }
+      }, { passive: true });
+
+      if (document.readyState === 'complete') {
+        setTimeout(armObserver, 1400);
+      } else {
+        window.addEventListener('load', () => setTimeout(armObserver, 1400), { once: true });
       }
     })();
   </script>
