@@ -33,6 +33,7 @@ Allow: /
 User-agent: *
 Allow: /
 Disallow: /proposta/
+Disallow: /elite-prime-clean-orcamento-pos-obra-t8k4m
 
 Sitemap: https://www.offdata.digital/sitemap.xml
 Sitemap: https://www.offdata.digital/blog/sitemap-index.xml
