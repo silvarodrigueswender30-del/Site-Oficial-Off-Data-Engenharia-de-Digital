@@ -104,6 +104,24 @@
             ]
         },
         {
+            "source": "/proposta/med-surf-7k4m2",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/med-surf-7k4m2/",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
             "source": "/proposta/solar-do-forte-r7x3p",
             "headers": [
                 {
@@ -195,6 +213,14 @@
         }
     ],
     "rewrites": [
+        {
+            "source": "/proposta/med-surf-7k4m2",
+            "destination": "/proposta/med-surf-7k4m2/index.html"
+        },
+        {
+            "source": "/proposta/med-surf-7k4m2/",
+            "destination": "/proposta/med-surf-7k4m2/index.html"
+        },
         {
             "source": "/proposta/solar-do-forte-r7x3p",
             "destination": "/proposta/solar-do-forte-r7x3p/index.html"
