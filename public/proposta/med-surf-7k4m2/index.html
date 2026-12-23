@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#044AB3" />
+  <base href="/proposta/med-surf-7k4m2/" />
+  <title>Proposta Comercial · Med Surf (Nelson Medeiros) | Off Data</title>
+  <meta name="description" content="Proposta comercial de gestão de anúncios, Perfil do Google e social media preparada pela Off Data Engenharia Digital para a Med Surf (Medsurf House Itamambuca)." />
+  <link rel="icon" href="assets/logo-off.svg" type="image/svg+xml" />
+
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" /></noscript>
+
+  <style>
+    @font-face {
+      font-family: 'PP Neue Montreal';
+      src: url('assets/fonts/PPNeueMontreal-Regular.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'PP Neue Montreal';
+      src: url('assets/fonts/PPNeueMontreal-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --blue: #044AB3;
+      --navy-start: #0A0F20;
+      --navy-end: #0A1A3A;
+      --black: #151515;
+      --surface-dark: #1C1C1E;
+      --white: #FFFFFF;
+      --ink-dark: #151515;
+      --ink-muted: #4A5568;
+      --header-capsule: rgba(1, 30, 76, 0.86);
+      --accent-cyan: #6FE3FF;
+      --ok-mint: #5BE3A8;
+      --warn-amber: #FFCE73;
+      --border-light: rgba(255, 255, 255, 0.20);
+      --border-subtle: rgba(255, 255, 255, 0.14);
+      --glass-card: rgba(255, 255, 255, 0.08);
+      --text-soft: rgba(255, 255, 255, 0.86);
+      --text-mid: rgba(255, 255, 255, 0.74);
+      --font-main: 'PP Neue Montreal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'Fragment Mono', ui-monospace, 'Courier New', monospace;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-sm: 4px;
+      --radius-md: 6px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; overflow-x: clip; }
+    body {
+      font-family: var(--font-main);
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--white);
+      background-color: var(--black);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    :focus-visible { outline: 3px solid var(--accent-cyan); outline-offset: 3px; }
+    code {
+      font-family: var(--font-mono);
+      font-size: 0.88em;
+      background: rgba(255,255,255,0.10);
+      padding: 0.1em 0.35em;
+      border-radius: 3px;
+    }
+    .container { width: min(1320px, 100% - 3rem); margin-inline: auto; }
+    @media (max-width: 767px) { .container { width: min(1320px, 100% - 1.75rem); } }
+
+    /* HEADER GLASSMORPHISM OFF DATA */
+    .header { position: fixed; inset: 0 0 auto 0; z-index: 90; padding: 0.875rem 0; pointer-events: none; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .header-capsule {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-height: 46px;
+      padding: 0.375rem 0.875rem;
+      border-radius: var(--radius-sm);
+      background-color: var(--header-capsule);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.14);
+      transition: background-color 320ms var(--ease-spring);
+    }
+    .header.is-light .header-capsule { background-color: var(--blue); }
+    .brand-link { display: inline-flex; align-items: center; gap: 0.625rem; min-height: 44px; font-weight: 500; font-size: 0.95rem; white-space: nowrap; }
+    .brand-logo-off { width: 24px; height: 25px; filter: brightness(0) invert(1); flex-shrink: 0; }
+    .header-nav { display: flex; align-items: center; gap: 0.25rem; }
+    .header-nav a {
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem;
+      border-radius: var(--radius-sm); font-size: 0.875rem; font-weight: 500; color: var(--text-soft);
+      transition: background-color 220ms var(--ease-spring), color 220ms var(--ease-spring);
+    }
+    .header-nav a:hover { background-color: rgba(255,255,255,0.12); color: var(--white); }
+    .header-pill-client { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.02em; color: var(--white); white-space: nowrap; }
+    @media (max-width: 960px) { .header-nav { display: none; } }
+    @media (max-width: 520px) { .header-capsule { padding: 0.25rem 0.625rem; } .header-pill-client { font-size: 0.64rem; } }
+
+    /* TAGS E BOTÕES SIGNATURE */
+    .section-tag {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.02em; text-transform: uppercase; color: var(--text-soft);
+    }
+    .cube-tag { width: 0.625rem; height: 0.625rem; background-color: var(--blue); display: inline-block; flex-shrink: 0; animation: cubePulse 1.3s ease-in-out infinite; }
+    .section--blue .cube-tag, .hero .cube-tag { background-color: var(--accent-cyan); }
+    .section--light .section-tag { color: var(--blue); }
+    .section--light .cube-tag { background-color: var(--blue); }
+    @keyframes cubePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+
+    .button {
+      display: inline-flex; align-items: center; justify-content: space-between; gap: 1.5rem;
+      min-height: 48px; padding: 0.25rem 0.25rem 0.25rem 1.125rem;
+      border-radius: var(--radius-sm); background-color: var(--white); color: var(--blue);
+      font-family: var(--font-main); font-size: 0.95rem; font-weight: 500; border: 1px solid transparent; cursor: pointer;
+      transition: transform 280ms var(--ease-spring), opacity 280ms var(--ease-spring);
+    }
+    .button:hover { opacity: 0.94; transform: translateY(-1px); }
+    .arrow-box {
+      width: 40px; height: 40px; border-radius: var(--radius-sm); background-color: var(--blue); color: var(--white);
+      display: inline-flex; align-items: center; justify-content: center; position: relative; overflow: hidden; flex-shrink: 0;
+    }
+    .arrow-box svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 380ms var(--ease-spring); }
+    .arrow-box svg.arrow-clone { position: absolute; transform: translate(-145%, 145%); }
+    .button:hover .arrow-box svg.arrow-main { transform: translate(145%, -145%); }
+    .button:hover .arrow-box svg.arrow-clone { transform: translate(0, 0); }
+    .button.button--blue { background-color: var(--blue); color: var(--white); }
+    .button.button--blue .arrow-box { background-color: var(--white); color: var(--blue); }
+    .button.button--ghost {
+      background-color: rgba(255,255,255,0.10); color: var(--white); border: 1px solid rgba(255,255,255,0.32);
+      padding: 0.25rem 1.25rem; gap: 0.625rem;
+    }
+    .button.button--ghost:hover { background-color: rgba(255,255,255,0.18); }
+    .button.button--ghost-dark {
+      background-color: transparent; color: var(--blue); border: 1px solid rgba(4, 74, 179, 0.38);
+      padding: 0.25rem 1.25rem; gap: 0.625rem;
+    }
+    .button.button--ghost-dark:hover { background-color: rgba(4, 74, 179, 0.06); }
+
+    /* SEÇÕES BASE */
+    section { padding: 5rem 0; position: relative; }
+    .section--blue { background: linear-gradient(155deg, var(--blue) 0%, #03398B 100%); color: var(--white); }
+    .section--dark { background-color: var(--black); color: var(--white); }
+    .section--light { background-color: var(--white); color: var(--ink-dark); }
+    h1, h2, h3 { font-family: var(--font-main); font-weight: 400; letter-spacing: -0.025em; line-height: 1.08; }
+    .section-head { max-width: 52rem; margin-bottom: 2.75rem; }
+    .section-head h2 { font-size: clamp(1.9rem, 4vw, 3.2rem); margin-top: 0.9rem; }
+    .section-lead { font-size: clamp(1rem, 1.3vw, 1.15rem); color: var(--text-soft); margin-top: 0.9rem; max-width: 62ch; }
+    .section--light .section-lead { color: var(--ink-muted); }
+
+    /* 1. HERO */
+    .hero {
+      padding: 8rem 0 5rem;
+      background:
+        radial-gradient(850px 460px at 88% 8%, rgba(111, 227, 255, 0.22), transparent 60%),
+        linear-gradient(135deg, var(--navy-start) 0%, var(--blue) 58%, var(--navy-end) 100%);
+      color: var(--white);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 2.5rem; align-items: end; }
+    .hero-client-badge {
+      display: inline-flex; align-items: center; gap: 0.625rem; padding: 0.5rem 0.875rem;
+      border-radius: var(--radius-sm); background: var(--glass-card); border: 1px solid var(--border-light); margin-bottom: 1.4rem;
+    }
+    .hero-client-badge span { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.02em; color: var(--white); }
+    .hero h1 { font-size: clamp(2rem, 4.2vw, 3.6rem); line-height: 1.05; letter-spacing: -0.03em; max-width: 21ch; }
+    .hero-desc { margin-top: 1.35rem; font-size: clamp(1rem, 1.35vw, 1.16rem); color: var(--text-soft); max-width: 56ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.875rem; margin-top: 2rem; }
+    .hero-spec-box { background: var(--glass-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.5rem; backdrop-filter: blur(8px); }
+    .hero-spec-title { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent-cyan); margin-bottom: 1rem; }
+    .spec-list { list-style: none; display: grid; gap: 0.75rem; }
+    .spec-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-subtle); font-size: 0.92rem; }
+    .spec-list li:first-child { padding-top: 0; border-top: 0; }
+    .spec-list span { color: var(--text-mid); font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; }
+    .spec-list strong { font-weight: 500; color: var(--white); text-align: right; }
+    @media (max-width: 960px) { .hero { padding: 6.75rem 0 4rem; } .hero-grid { grid-template-columns: 1fr; } }
+
+    /* BANNERS, CARDS E PRINTS */
+    .good-banner {
+      background: linear-gradient(180deg, rgba(91, 227, 168, 0.10) 0%, var(--surface-dark) 100%);
+      border: 1px solid rgba(91, 227, 168, 0.35);
+      border-radius: var(--radius-md); padding: 1.5rem 1.75rem; margin-bottom: 2rem; display: flex; flex-direction: column; gap: 0.5rem;
+    }
+    .good-banner-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .pill-status {
+      font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; padding: 0.25rem 0.625rem;
+      border-radius: var(--radius-sm); background: rgba(111, 227, 255, 0.12); color: var(--accent-cyan); border: 1px solid rgba(111, 227, 255, 0.28);
+    }
+    .pill-status--good { background: rgba(91, 227, 168, 0.14); color: var(--ok-mint); border-color: rgba(91, 227, 168, 0.35); }
+    .pill-status--warn { background: rgba(255, 206, 115, 0.12); color: var(--warn-amber); border-color: rgba(255, 206, 115, 0.35); }
+
+    .prints-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .print-figure {
+      background: var(--surface-dark); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column;
+    }
+    .print-figure img { width: 100%; height: 260px; object-fit: cover; object-position: top center; border-bottom: 1px solid var(--border-subtle); }
+    .print-figure figcaption { padding: 1.15rem 1.25rem; font-size: 0.92rem; color: var(--text-soft); display: flex; flex-direction: column; gap: 0.35rem; }
+    .print-figure figcaption strong { color: var(--white); font-weight: 500; font-size: 1rem; }
+    .privacy-caption { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-mid); text-transform: uppercase; }
+    @media (max-width: 820px) { .prints-grid { grid-template-columns: 1fr; } }
+
+    /* BUSCAS / OBSERVAÇÃO DATADA */
+    .search-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 1.5rem; }
+    .glass-box { background: var(--glass-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.75rem; }
+    .glass-box h3 { font-size: 1.25rem; font-weight: 500; margin-bottom: 0.75rem; }
+    .obs-list { list-style: none; display: grid; gap: 0.85rem; margin-top: 1rem; }
+    .obs-list li { padding-top: 0.85rem; border-top: 1px solid var(--border-subtle); font-size: 0.95rem; color: var(--text-soft); }
+    .obs-list li:first-child { padding-top: 0; border-top: 0; }
+    .chip-wrap { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+    .chip {
+      font-family: var(--font-mono); font-size: 0.75rem; padding: 0.35rem 0.7rem; border-radius: var(--radius-sm);
+      background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.22); color: var(--white);
+    }
+    @media (max-width: 900px) { .search-grid { grid-template-columns: 1fr; } }
+
+    /* 3 FRENTES DE AÇÃO */
+    .scope-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .scope-card {
+      background: var(--surface-dark); border: 1px solid var(--border-subtle); border-radius: var(--radius-md);
+      padding: 1.75rem; display: flex; flex-direction: column; gap: 0.9rem;
+    }
+    .scope-code { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--accent-cyan); }
+    .scope-card h3 { font-size: 1.35rem; font-weight: 500; }
+    .scope-card p { font-size: 0.93rem; color: var(--text-soft); }
+    .check-list { list-style: none; display: grid; gap: 0.65rem; font-size: 0.91rem; color: var(--text-soft); }
+    .check-list li { position: relative; padding-left: 1.3rem; }
+    .check-list li::before { content: "→"; position: absolute; left: 0; color: var(--accent-cyan); font-family: var(--font-mono); }
+    @media (max-width: 980px) { .scope-grid { grid-template-columns: 1fr; } }
+
+    /* INVESTIMENTO + SIMULADOR + TABELA DE MESES */
+    .pricing-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 1.75rem; }
+    .price-card {
+      background: rgba(10, 15, 32, 0.45); border: 1px solid var(--border-light); border-radius: var(--radius-md);
+      padding: 1.75rem; display: flex; flex-direction: column; gap: 0.85rem;
+    }
+    .price-card--featured { background: rgba(10, 15, 32, 0.72); border-color: var(--accent-cyan); }
+    .price-tag { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--accent-cyan); }
+    .price-card h3 { font-size: 1.35rem; font-weight: 500; }
+    .price-value { font-size: 2.35rem; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; }
+    .price-value small { font-size: 0.95rem; font-weight: 400; color: var(--text-soft); display: block; margin-top: 0.2rem; }
+    @media (max-width: 980px) { .pricing-grid { grid-template-columns: 1fr; } }
+
+    .budget-panel {
+      display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 1.75rem;
+      background: rgba(10, 15, 32, 0.55); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 2rem;
+    }
+    .budget-info h3 { font-size: 1.5rem; margin-top: 0.65rem; }
+    .budget-info p { margin-top: 0.75rem; color: var(--text-soft); font-size: 0.95rem; }
+    .budget-cycle { margin-top: 1.25rem; display: grid; gap: 0.75rem; font-size: 0.92rem; color: var(--text-soft); }
+    .budget-cycle div { padding: 0.75rem 1rem; border-radius: var(--radius-sm); background: rgba(255,255,255,0.06); border: 1px solid var(--border-subtle); }
+    .sim-box { background: rgba(255,255,255,0.06); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+    .sim-label-row { display: flex; justify-content: space-between; align-items: baseline; }
+    .sim-label-row output { font-family: var(--font-mono); font-size: 1.15rem; color: var(--accent-cyan); }
+    input[type="range"] { width: 100%; accent-color: var(--accent-cyan); height: 6px; cursor: pointer; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .sim-preset {
+      min-height: 44px; padding: 0.35rem 0.85rem; border-radius: var(--radius-sm); border: 1px solid var(--border-light);
+      background: transparent; color: var(--white); font-family: var(--font-mono); font-size: 0.78rem; cursor: pointer;
+    }
+    .sim-preset[aria-pressed="true"] { background: var(--white); color: var(--blue); border-color: var(--white); font-weight: 500; }
+    .sim-outputs { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    .sim-metric { background: rgba(10, 15, 32, 0.6); border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 0.85rem 1rem; }
+    .sim-metric span { display: block; font-size: 0.78rem; color: var(--text-mid); }
+    .sim-metric strong { font-size: 1.35rem; font-weight: 500; color: var(--white); }
+    .sim-disclaimer { font-size: 0.84rem; color: var(--text-soft); border-top: 1px solid var(--border-subtle); padding-top: 0.75rem; }
+    @media (max-width: 960px) { .budget-panel { grid-template-columns: 1fr; padding: 1.5rem; } }
+
+    /* QUADRO RESUMO DO QUE VOCÊ PAGA */
+    .pay-summary {
+      margin-top: 1.75rem; background: rgba(10, 15, 32, 0.55); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.75rem;
+    }
+    .pay-summary h3 { font-size: 1.35rem; margin-bottom: 1rem; }
+    .pay-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+    .pay-table th, .pay-table td { text-align: left; padding: 0.85rem 0.75rem; border-bottom: 1px solid var(--border-subtle); }
+    .pay-table th { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--accent-cyan); font-weight: 400; }
+    .pay-table tr:last-child td { border-bottom: 0; font-weight: 500; color: var(--white); }
+    @media (max-width: 720px) { .pay-table { display: block; overflow-x: auto; } }
+
+    /* TIMELINE E RESPONSABILIDADES */
+    .timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .step-card { background: var(--glass-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.5rem; display: flex; flex-direction: column; gap: 0.55rem; }
+    .step-when { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--accent-cyan); }
+    .step-card h3 { font-size: 1.15rem; font-weight: 500; }
+    .step-card p { font-size: 0.9rem; color: var(--text-soft); }
+    @media (max-width: 980px) { .timeline { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .timeline { grid-template-columns: 1fr; } }
+
+    .resp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 2rem; }
+    .resp-card { background: var(--surface-dark); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); padding: 1.75rem; }
+    .resp-card h3 { font-size: 1.3rem; font-weight: 500; margin-bottom: 1rem; }
+    @media (max-width: 820px) { .resp-grid { grid-template-columns: 1fr; } }
+
+    .honesty-note {
+      margin-top: 1.75rem; padding: 1.25rem 1.5rem; border-radius: var(--radius-sm);
+      background: rgba(10, 15, 32, 0.5); border: 1px solid var(--border-light); color: var(--text-soft); font-size: 0.93rem;
+    }
+
+    /* FAQ */
+    .faq-list { max-width: 56rem; border-top: 1px solid var(--border-light); }
+    .faq-item { border-bottom: 1px solid var(--border-light); }
+    .faq-btn {
+      width: 100%; min-height: 56px; padding: 1.2rem 0; background: transparent; border: 0; color: var(--white);
+      font-family: var(--font-main); font-size: 1.08rem; font-weight: 500; text-align: left; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .faq-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-cyan); margin-right: 0.65rem; flex-shrink: 0; }
+    .faq-q-text { flex: 1; }
+    .faq-icon {
+      width: 32px; height: 32px; border-radius: var(--radius-sm); border: 1px solid var(--border-light);
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-mono); font-size: 1.1rem;
+      transition: transform 240ms var(--ease-spring), background-color 240ms var(--ease-spring);
+    }
+    .faq-btn[aria-expanded="true"] .faq-icon { background-color: var(--blue); border-color: var(--accent-cyan); transform: rotate(45deg); }
+    .faq-panel { padding: 0 0 1.25rem 2.2rem; color: var(--text-soft); font-size: 0.95rem; max-width: 65ch; }
+    .faq-panel[hidden] { display: none; }
+    @media (max-width: 640px) { .faq-panel { padding-left: 0; } }
+
+    /* CTA FINAL BRANCA */
+    .cta-box { padding: 5rem 0; }
+    .cta-grid { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 2.5rem; align-items: center; }
+    .cta-box h2 { font-size: clamp(2rem, 4vw, 3.4rem); font-weight: 500; color: var(--blue); line-height: 1.02; margin-top: 1rem; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 0.875rem; margin-top: 2rem; }
+    .cta-summary { background: #F4F7FC; border: 1px solid #D5E1F5; border-radius: var(--radius-md); padding: 1.75rem; color: var(--ink-dark); }
+    .cta-summary h3 { font-size: 1.15rem; font-weight: 500; color: var(--blue); margin-bottom: 0.875rem; }
+    .cta-summary ul { list-style: none; display: grid; gap: 0.65rem; font-size: 0.92rem; color: #253247; }
+    @media (max-width: 900px) { .cta-grid { grid-template-columns: 1fr; } }
+
+    .footer { background-color: var(--black); color: var(--text-soft); padding: 2.25rem 0; border-top: 1px solid var(--border-subtle); font-size: 0.875rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+    .footer-brand { display: inline-flex; align-items: center; gap: 0.625rem; color: var(--white); font-weight: 500; }
+    .footer-brand a { text-decoration: underline; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header" id="topHeader">
+    <div class="container header-inner">
+      <div class="header-capsule">
+        <a href="#inicio" class="brand-link" aria-label="Off Data Engenharia Digital">
+          <img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="24" height="25" />
+          <span>Off Data</span>
+        </a>
+        <nav class="header-nav" aria-label="Navegação da proposta">
+          <a href="#diagnostico">Diagnóstico</a>
+          <a href="#buscas">Buscas</a>
+          <a href="#escopo">O que faremos</a>
+          <a href="#investimento">Investimento</a>
+          <a href="#faq">Dúvidas</a>
+        </nav>
+      </div>
+      <div class="header-capsule">
+        <span class="header-pill-client">Proposta · Med Surf</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-client-badge">
+            <span>Proposta para a Med Surf · Nelson Medeiros</span>
+          </div>
+          <h1>Nelson, a Medsurf House já tem um bom site e nota 5,0 no Google — agora vamos transformar isso em conversas diretas no WhatsApp.</h1>
+          <p class="hero-desc">
+            A casa na Praia de Itamambuca tem história autêntica do surf, piscina com cascata e site apresentável. Por isso <strong>não estamos vendendo um site novo</strong>: vamos focar em anúncios no Facebook e Instagram para gerar reservas diretas, com <strong>2 meses de bônus</strong> no Perfil do Google/Maps e no Instagram <code>@medsurf2013</code>.
+          </p>
+          <div class="hero-actions">
+            <a href="#investimento" class="button">
+              <span>Ver proposta</span>
+              <span class="arrow-box" aria-hidden="true">
+                <svg class="arrow-main" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                <svg class="arrow-clone" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a href="#aprovar" class="button button--ghost" data-wa="Olá! Aqui é o Nelson da Med Surf (Medsurf House Itamambuca). Vi a proposta e quero conversar.">
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-spec-box" aria-label="Resumo do raio-x atual">
+          <div class="hero-spec-title">// Raio-X Coletado (23/12/2026)</div>
+          <ul class="spec-list">
+            <li><span>Negócio</span><strong>Medsurf House Itamambuca</strong></li>
+            <li><span>Google Maps</span><strong>5,0 ★ · Casa de férias</strong></li>
+            <li><span>Site atual</span><strong>medsurf.com.br (1,15s mobile)</strong></li>
+            <li><span>Instagram</span><strong>@medsurf2013 (630 seg.)</strong></li>
+            <li><span>Proposta</span><strong>R$ 480/mês + 2 bônus</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. O QUE ENCONTRAMOS -->
+    <section class="section--dark" id="diagnostico">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Diagnóstico real · 23/12/2026</span>
+          <h2>O que encontramos no site, no Google e no Instagram</h2>
+          <p class="section-lead">
+            Analisamos a presença pública da Medsurf House sem login e sem alterar nada. A base é boa — e encontramos quatro pontos concretos que podem gerar mais contatos diretos.
+          </p>
+        </div>
+
+        <div class="good-banner">
+          <div class="good-banner-top">
+            <h3 style="font-size:1.25rem;font-weight:500;">O que já está bom na Medsurf House</h3>
+            <span class="pill-status pill-status--good">Site preservado · Sem venda de site</span>
+          </div>
+          <p style="color:var(--text-soft);">
+            O site <code>medsurf.com.br</code> é rápido no celular (~1,15s), mostra fotos reais da casa (3 quartos, piscina com cascata, até 8 hóspedes, 4 vagas) e valoriza a história verdadeira da família Medeiros no surf em Itamambuca. A ficha no Google Maps já está ativa com nota <strong>5,0 ★</strong> e site vinculado.
+          </p>
+        </div>
+
+        <div class="prints-grid">
+          <figure class="print-figure">
+            <img src="assets/prints/medsurf-site-desktop.webp" alt="Captura desktop de medsurf.com.br para análise interna da proposta" width="960" height="600" loading="lazy" />
+            <figcaption>
+              <strong>1. Site bonito, mas com ajuste técnico de SEO pendente</strong>
+              <p>O <code>robots.txt</code> e o <code>sitemap.xml</code> ainda apontam para o endereço de teste <code>medsurf-house-itamambuca.web.app</code>, e faltam tag <code>canonical</code> e Schema de hospedagem para o Google.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="print-figure">
+            <img src="assets/prints/medsurf-site-mobile.webp" alt="Captura mobile de medsurf.com.br mostrando CTA principal para o Airbnb" width="960" height="600" loading="lazy" />
+            <figcaption>
+              <strong>2. Botão principal levando para plataforma com taxa</strong>
+              <p>No celular, o destaque dourado vai para o Airbnb (com taxas de intermediação) e o Booking usa outro título (<em>"Sinta a natureza em Ubatuba!"</em>). Anúncios direto para o WhatsApp fortalecem reservas diretas.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="print-figure">
+            <img src="assets/prints/medsurf-google-maps.webp" alt="Ficha Medsurf House no Google Maps com nota 5,0 estrelas" width="960" height="600" loading="lazy" />
+            <figcaption>
+              <strong>3. Perfil Google Maps (5,0 ★) com espaço para crescer</strong>
+              <p>A ficha é reivindicada e tem localização excelente na Rua 21, mas ainda sem horários completos, poucos posts (<em>"casa para locação"</em>) e forte disputa de vizinhos no mapa de Itamambuca.</p>
+            </figcaption>
+          </figure>
+
+          <figure class="print-figure">
+            <img src="assets/prints/medsurf-instagram.webp" alt="Perfil @medsurf2013 no Instagram com 630 seguidores" width="960" height="600" loading="lazy" />
+            <figcaption>
+              <strong>4. Instagram @medsurf2013 (630 seguidores · 445 posts)</strong>
+              <p>Perfil com histórico e bio convidativa, mas ainda com alcance pequeno perto do potencial da casa. Os 2 meses de bônus ajudam a organizar Reels, fotos da casa e rotina de Itamambuca.</p>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="privacy-caption">Capturas coletadas em 23/12/2026 exclusivamente para análise interna da proposta.</p>
+      </div>
+    </section>
+
+    <!-- 3. COMO A MED SURF APARECE HOJE NAS BUSCAS -->
+    <section class="section--blue" id="buscas">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Observação datada · 23/12/2026</span>
+          <h2>Como a Med Surf aparece hoje nas buscas de Itamambuca</h2>
+          <p class="section-lead">
+            Mapeamento feito em 23/12/2026 apenas como fotografia do cenário atual (não é promessa de posição nem de ranking).
+          </p>
+        </div>
+
+        <div class="search-grid">
+          <div class="glass-box">
+            <span class="pill-status">Observação de buscas locais</span>
+            <h3 style="margin-top:0.75rem;">Marca forte; buscas genéricas disputadas</h3>
+            <ul class="obs-list">
+              <li><strong>Busca pela marca ("Medsurf House" / "medsurf.com.br"):</strong> o site oficial e a ficha no Google Maps (5,0 ★) aparecem diretamente.</li>
+              <li><strong>Busca genérica ("casa de temporada Itamambuca Ubatuba"):</strong> os primeiros resultados são dominados por portais (Airbnb, Booking) e por casas/pousadas vizinhas com mais avaliações e fichas mais completas.</li>
+              <li><strong>Oportunidade:</strong> combinar anúncios no Meta para quem pesquisa Ubatuba/Itamambuca + otimização do Perfil Google e ajuste do <code>sitemap.xml</code> do site ajuda a empresa a aparecer melhor.</li>
+            </ul>
+          </div>
+
+          <div class="glass-box">
+            <span class="pill-status">Concorrentes observados em Itamambuca</span>
+            <h3 style="margin-top:0.75rem;">Quem aparece ao redor no Maps e nas buscas</h3>
+            <p style="color:var(--text-soft);font-size:0.93rem;">
+              No próprio mapa da Rua 21 e nas buscas por hospedagem em Itamambuca em 23/12/2026, estes nomes disputam a atenção do turista:
+            </p>
+            <div class="chip-wrap">
+              <span class="chip">Casa Das palmeiras pé na areia</span>
+              <span class="chip">House da Lui</span>
+              <span class="chip">Maloquinha Itamambuca</span>
+              <span class="chip">BAI BAI Itamambuca</span>
+              <span class="chip">Mandacaru Chalés / Eco Resort</span>
+            </div>
+            <p style="color:var(--text-mid);font-size:0.86rem;">
+              Observação honesta: o resultado nas buscas depende de concorrência, avaliações, orçamento e tempo. Trabalhamos para a Medsurf House aparecer melhor de forma consistente.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. O QUE VAMOS FAZER (3 FRENTES) -->
+    <section class="section--dark" id="escopo">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Plano em 3 frentes</span>
+          <h2>O que vamos fazer pela Medsurf House</h2>
+          <p class="section-lead">
+            Trabalho contínuo nos anúncios + dois bônus concretos de 2 meses no Google/Maps e no Instagram.
+          </p>
+        </div>
+
+        <div class="scope-grid">
+          <article class="scope-card">
+            <span class="scope-code">Frente 01 · Serviço Principal</span>
+            <h3>Anúncios no Facebook e Instagram</h3>
+            <p>Campanhas focadas em gerar conversas de reserva direta no WhatsApp da Medsurf House.</p>
+            <ul class="check-list">
+              <li>Criação e gestão de campanhas no Meta Ads (Facebook e Instagram)</li>
+              <li>Segmentação para famílias, casais e surfistas interessados em Itamambuca / Ubatuba</li>
+              <li>Acompanhamento <strong>todos os dias</strong> e ajustes de criativos/público</li>
+              <li>Painel semanal com valor investido, mensagens recebidas, custo por mensagem e comprovantes da Meta</li>
+            </ul>
+          </article>
+
+          <article class="scope-card">
+            <span class="scope-code">Frente 02 · Bônus de 2 Meses (R$ 0)</span>
+            <h3>Perfil do Google (Maps) + SEO básico do site</h3>
+            <p>Apoio concreto para a casa aparecer melhor nas buscas e no Google Maps, sem custo nos 2 primeiros meses.</p>
+            <ul class="check-list">
+              <li>Padronizar nome, categorias, descrição com termos locais de Itamambuca, atributos e horários</li>
+              <li>Organizar fotos, publicações periódicas, respostas às avaliações e plano para coletar novas avaliações</li>
+              <li>Conferir vínculo do site no Perfil e configurar Google Search Console</li>
+              <li>Ajustes técnicos básicos no site (<code>sitemap.xml</code>, <code>canonical</code>, title/meta, Schema) <strong>somente com sua autorização e acesso</strong> (ou envio de guia ao responsável pelo site)</li>
+            </ul>
+          </article>
+
+          <article class="scope-card">
+            <span class="scope-code">Frente 03 · Bônus de 2 Meses (R$ 0)</span>
+            <h3>Social Media no Instagram (@medsurf2013)</h3>
+            <p>Criação de conteúdo e publicações regulares com o material semanal enviado por você.</p>
+            <ul class="check-list">
+              <li>Organização visual do perfil, Destaques e chamadas claras para o WhatsApp</li>
+              <li>Publicações semanais destacando a casa, piscina com cascata, varanda e a Praia de Itamambuca</li>
+              <li>Valorização da história autêntica da família Medeiros no surf</li>
+              <li>Ao fim dos 2 meses de bônus, você decide livremente se deseja continuar</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INVESTIMENTO + SIMULADOR + QUADRO DE MESES -->
+    <section class="section--blue" id="investimento">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Investimento transparente</span>
+          <h2>Quanto custa e o que está incluído</h2>
+          <p class="section-lead">
+            Valor mensal fixo pelo gerenciamento dos anúncios, dois bônus gratuitos nos 2 primeiros meses e verba de mídia separada sob seu controle.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card--featured">
+            <span class="price-tag">Serviço Principal · Mensal</span>
+            <h3>Gerenciamento de Anúncios</h3>
+            <div class="price-value">R$ 480 <small>por mês (Facebook e Instagram)</small></div>
+            <ul class="check-list">
+              <li>Campanhas focadas em gerar conversas no WhatsApp</li>
+              <li>Acompanhamento diário e otimizações contínuas</li>
+              <li>Painel semanal com investido, mensagens, custo por mensagem e comprovantes da Meta</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <span class="price-tag">Bônus 1 · 2 primeiros meses</span>
+            <h3>Perfil Google &amp; Maps</h3>
+            <div class="price-value">R$ 0 <small>Bônus nos 2 primeiros meses</small></div>
+            <ul class="check-list">
+              <li>Gestão completa da ficha <code>Medsurf House</code> no Google Maps</li>
+              <li>Plano de avaliações, fotos, posts e Search Console</li>
+              <li>Ajustes técnicos básicos no site atual mediante autorização/acesso</li>
+            </ul>
+          </article>
+
+          <article class="price-card">
+            <span class="price-tag">Bônus 2 · 2 primeiros meses</span>
+            <h3>Social Media (Instagram)</h3>
+            <div class="price-value">R$ 0 <small>Bônus nos 2 primeiros meses</small></div>
+            <ul class="check-list">
+              <li>Criação de conteúdo e publicações no <code>@medsurf2013</code></li>
+              <li>Produzido a partir das fotos e vídeos enviados semanalmente por você</li>
+              <li>Sem compromisso automático após o 2º mês</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- VERBA SEMANAL + MINI-SIMULADOR -->
+        <div class="budget-panel" id="simulador">
+          <div class="budget-info">
+            <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Verba dos anúncios (separada)</span>
+            <h3>Verba semanal controlada por você</h3>
+            <p>
+              A verba paga às plataformas de anúncio é separada dos R$ 480/mês. A referência usada em hospedagem é <strong>R$ 20 por dia (R$ 140 por semana)</strong>, podendo ser ajustada por você a qualquer momento.
+            </p>
+            <div class="budget-cycle">
+              <div><strong>1. Verba da semana:</strong> você define o valor semanal (referência R$ 140/semana) e envia semanalmente via Pix para veiculação na Meta.</div>
+              <div><strong>2. Anúncios rodando:</strong> acompanhamos todos os dias para atrair interessados para o seu WhatsApp.</div>
+              <div><strong>3. Painel semanal com prestação de contas:</strong> toda semana você vê o valor investido, mensagens recebidas, custo por mensagem e os comprovantes oficiais de pagamento da Meta.</div>
+            </div>
+          </div>
+
+          <div class="sim-box">
+            <div class="sim-label-row">
+              <label for="dailyBudget"><strong>Simulador da verba de mídia</strong></label>
+              <output id="outDaily" for="dailyBudget">R$ 20 / dia</output>
+            </div>
+            <input id="dailyBudget" type="range" min="15" max="100" step="5" value="20" aria-label="Escolher verba diária de anúncios em reais" />
+            <div class="sim-presets" role="group" aria-label="Valores rápidos de verba diária">
+              <button type="button" class="sim-preset" data-val="20" aria-pressed="true">R$ 20/dia (Ref.)</button>
+              <button type="button" class="sim-preset" data-val="35" aria-pressed="false">R$ 35/dia</button>
+              <button type="button" class="sim-preset" data-val="50" aria-pressed="false">R$ 50/dia</button>
+            </div>
+            <div class="sim-outputs" aria-live="polite">
+              <div class="sim-metric">
+                <span>Verba por semana (7 dias)</span>
+                <strong id="outWeekly">R$ 140</strong>
+              </div>
+              <div class="sim-metric">
+                <span>Verba mensal (4 semanas)</span>
+                <strong id="outMonthly">R$ 560</strong>
+              </div>
+            </div>
+            <p class="sim-disclaimer">
+              <strong>Aviso importante:</strong> esta simulação mostra <strong>apenas a verba dos anúncios</strong> e <strong>não inclui</strong> o valor do gerenciamento mensal (R$ 480/mês).
+            </p>
+          </div>
+        </div>
+
+        <!-- O QUE VOCÊ PAGA NO 1º MÊS E NOS MESES SEGUINTES -->
+        <div class="pay-summary">
+          <h3>O que você paga no 1º mês e nos meses seguintes (referência com R$ 140/semana)</h3>
+          <table class="pay-table">
+            <thead>
+              <tr>
+                <th>Período</th>
+                <th>Gerenciamento</th>
+                <th>Bônus Google + IG</th>
+                <th>Verba de mídia (ref. 4 sem.)</th>
+                <th>Total de referência</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Mês 1</td>
+                <td>R$ 480,00</td>
+                <td>R$ 0,00 (Bônus)</td>
+                <td>R$ 560,00 (R$ 140 × 4)</td>
+                <td><strong>R$ 1.040,00</strong></td>
+              </tr>
+              <tr>
+                <td>Mês 2</td>
+                <td>R$ 480,00</td>
+                <td>R$ 0,00 (Bônus)</td>
+                <td>R$ 560,00 (R$ 140 × 4)</td>
+                <td><strong>R$ 1.040,00</strong></td>
+              </tr>
+              <tr>
+                <td>Mês 3 em diante</td>
+                <td>R$ 480,00</td>
+                <td>Opcional (a combinar)</td>
+                <td>R$ 560,00 (R$ 140 × 4)</td>
+                <td><strong>R$ 1.040,00</strong></td>
+              </tr>
+              <tr>
+                <td>Acumulado (3 primeiros meses)</td>
+                <td>R$ 1.440,00</td>
+                <td>R$ 0,00</td>
+                <td>R$ 1.680,00</td>
+                <td>R$ 3.120,00 (referência)</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="sim-disclaimer" style="margin-top:0.75rem;">
+            Valores de referência calculados com 4 semanas por mês (R$ 140/semana). A verba de anúncios é definida e ajustada livremente pelo cliente.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COMO FUNCIONA + 7. RESPONSABILIDADES -->
+    <section class="section--dark" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Operação segura e transparente</span>
+          <h2>Como funciona na prática</h2>
+          <p class="section-lead">
+            A conta de anúncios, o Perfil do Google, o Instagram e o site continuam sempre em seu nome. Entramos como parceiros sem pedir sua senha.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="step-card">
+            <span class="step-when">Passo 01 · Sem senha</span>
+            <h3>Acesso como parceiro</h3>
+            <p>Você adiciona a Off Data como parceiro no Gerenciador de Negócios da Meta e como gerente no Perfil Google — podendo remover quando quiser.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-when">Passo 02 · Semana 1</span>
+            <h3>Google + ajustes do site</h3>
+            <p>Padronizamos a ficha do Google Maps e aplicamos os ajustes técnicos básicos no site (somente com sua autorização/acesso).</p>
+          </article>
+          <article class="step-card">
+            <span class="step-when">Passo 03 · Todos os dias</span>
+            <h3>Anúncios + acompanhamento</h3>
+            <p>Colocamos os anúncios no ar focados em WhatsApp e acompanhamos diariamente o desempenho e o custo por conversa.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-when">Passo 04 · Toda semana</span>
+            <h3>Painel + conteúdo semanal</h3>
+            <p>Você envia fotos/vídeos da casa e recebe o painel semanal com valor investido, mensagens, custo por mensagem e comprovantes da Meta.</p>
+          </article>
+        </div>
+
+        <!-- 7. RESPONSABILIDADES -->
+        <div class="resp-grid" id="responsabilidades">
+          <div class="resp-card">
+            <span class="pill-status" style="display:inline-block;margin-bottom:0.75rem;">Off Data Engenharia Digital</span>
+            <h3>O que nós fazemos</h3>
+            <ul class="check-list">
+              <li>Criação, configuração e otimização diária dos anúncios no Facebook e Instagram</li>
+              <li>Entrega semanal do painel com investido, mensagens recebidas, custo por mensagem e comprovantes da Meta</li>
+              <li>Gestão do Perfil Google/Maps e ajustes técnicos básicos de SEO no site (bônus 2 meses, com autorização)</li>
+              <li>Edição e publicação do conteúdo semanal no Instagram <code>@medsurf2013</code> (bônus 2 meses)</li>
+            </ul>
+          </div>
+
+          <div class="resp-card">
+            <span class="pill-status pill-status--good" style="display:inline-block;margin-bottom:0.75rem;">Med Surf · Nelson Medeiros</span>
+            <h3>O que o cliente faz</h3>
+            <ul class="check-list">
+              <li>Conceder acesso de parceiro na Meta e gerente no Perfil Google (e acesso/contato do site para ajustes autorizados)</li>
+              <li>Enviar fotos e vídeos curtos da casa e de Itamambuca toda semana para alimentar o Instagram e os anúncios</li>
+              <li>Definir e manter a verba semanal dos anúncios conforme disponibilidade</li>
+              <li>Responder com agilidade às conversas de orçamento que chegarem no WhatsApp</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="honesty-note">
+          <strong>Transparência sobre resultados:</strong> trabalhamos para a Medsurf House aparecer melhor no Google, no Maps e no Instagram e gerar conversas qualificadas no WhatsApp. Não prometemos primeira página do Google, posição fixa nem volume garantido de reservas, pois os resultados dependem de concorrência, avaliações, temporada, orçamento e tempo.
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ (7 PERGUNTAS HONESTAS) -->
+    <section class="section--blue" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Dúvidas comuns</span>
+          <h2>Perguntas frequentes</h2>
+          <p class="section-lead">Respostas diretas antes de começarmos.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1">
+              <span class="faq-num">01</span>
+              <span class="faq-q-text">Preciso pagar a verba dos anúncios toda semana?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">
+              Sim, enquanto quiser manter os anúncios ativos. A referência é R$ 20/dia (R$ 140/semana), separada dos R$ 480/mês do gerenciamento (pago via Pix no dia do fechamento do serviço). A verba é enviada semanalmente para a Off Data, com prestação de contas transparente e comprovantes oficiais da Meta no painel semanal. Se precisar ajustar ou pausar em alguma semana, combinamos sem burocracia.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span class="faq-num">02</span>
+              <span class="faq-q-text">Posso parar quando quiser?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              Sim. Você pode cancelar a qualquer momento, sem fidelidade obrigatória, mediante aviso prévio de <strong>3 semanas antes do fechamento do mês</strong>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span class="faq-num">03</span>
+              <span class="faq-q-text">Vocês pedem minha senha do Facebook, Instagram ou Google?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              Não. A conta de anúncios e o Perfil do Google são seus. Entramos como parceiro no Gerenciador de Negócios da Meta e como gerente no Google — sem senha — e você pode remover nosso acesso a qualquer momento.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span class="faq-num">04</span>
+              <span class="faq-q-text">E o site medsurf.com.br, continua sendo meu?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              100% seu. Não estamos vendendo um site novo e não fazemos nenhuma alteração em <code>medsurf.com.br</code> sem a sua autorização expressa. Caso quem mantenha o site seja um terceiro, podemos apenas enviar a lista de ajustes técnicos de SEO para ele aplicar.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              <span class="faq-num">05</span>
+              <span class="faq-q-text">Vocês garantem a primeira página do Google ou um número exato de reservas?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              Não. Nenhuma empresa séria controla o algoritmo do Google ou a decisão final do hóspede. Trabalhamos para a Medsurf House aparecer melhor nas buscas e no Maps e atrair conversas qualificadas — os resultados dependem de concorrência, avaliações, temporada, orçamento e tempo.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+              <span class="faq-num">06</span>
+              <span class="faq-q-text">Como acompanho quanto foi gasto e quantas mensagens chegaram?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              Toda semana você tem acesso a um painel objetivo mostrando: valor investido na semana, mensagens recebidas, custo por mensagem e os comprovantes de pagamento da Meta.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-7" id="faq-btn-7">
+              <span class="faq-num">07</span>
+              <span class="faq-q-text">O que acontece depois dos 2 meses de bônus (Google e Instagram)?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-7" role="region" aria-labelledby="faq-btn-7" hidden>
+              Ao concluir os 2 primeiros meses gratuitos de gerenciamento do Perfil Google e social media no Instagram, conversamos sobre os resultados e você escolhe livremente se quer contratar a continuidade ou seguir apenas com o gerenciamento de anúncios (R$ 480/mês).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CHAMADA FINAL -->
+    <section class="section--light cta-box" id="aprovar">
+      <div class="container cta-grid">
+        <div>
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Próximo passo</span>
+          <h2>Vamos ativar os anúncios da Medsurf House e organizar sua presença no Google.</h2>
+          <p class="section-lead">
+            Nelson, aprovando a proposta pelo WhatsApp já alinhamos os acessos como parceiro (sem senha) e iniciamos o trabalho com acompanhamento diário e painel semanal.
+          </p>
+          <div class="cta-actions">
+            <a href="#" class="button button--blue" data-wa="Olá! Aqui é o Nelson Medeiros da Med Surf. Vi a proposta comercial e quero aprovar para começarmos.">
+              <span>Aprovar pelo WhatsApp</span>
+              <span class="arrow-box" aria-hidden="true">
+                <svg class="arrow-main" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                <svg class="arrow-clone" viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a href="proposta-med-surf.pdf" download="proposta-med-surf.pdf" class="button button--ghost-dark">
+              <span>Baixar proposta em PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="cta-summary" aria-label="Resumo das condições comerciais">
+          <h3>Resumo da proposta</h3>
+          <ul>
+            <li><strong>Gerenciamento de anúncios (Meta):</strong> R$ 480,00 / mês (Pix no dia do fechamento do serviço)</li>
+            <li><strong>Bônus 1 — Perfil Google / Maps + SEO básico (2 meses):</strong> R$ 0,00</li>
+            <li><strong>Bônus 2 — Social Media Instagram @medsurf2013 (2 meses):</strong> R$ 0,00</li>
+            <li><strong>Verba de anúncios (separada):</strong> ref. R$ 20/dia (R$ 140/semana), enviada semanalmente com comprovantes da Meta</li>
+            <li><strong>Cancelamento:</strong> a qualquer momento, com aviso prévio de 3 semanas antes do fechamento do mês</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="22" height="23" />
+        <span>Off Data Engenharia Digital · <a href="https://www.offdata.digital/">offdata.digital</a></span>
+      </div>
+      <span>Proposta confidencial preparada para Med Surf (Medsurf House Itamambuca) · Nelson Medeiros</span>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "5534992362596";
+
+    document.querySelectorAll("[data-wa]").forEach((el) => {
+      const msg = el.getAttribute("data-wa") || "Olá! Vi a proposta da Med Surf e gostaria de conversar.";
+      el.setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg));
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    });
+
+    const slider = document.getElementById("dailyBudget");
+    const outDaily = document.getElementById("outDaily");
+    const outWeekly = document.getElementById("outWeekly");
+    const outMonthly = document.getElementById("outMonthly");
+    const presets = document.querySelectorAll(".sim-preset");
+
+    const fmtBRL = (val) => val.toLocaleString("pt-BR", {
+      style: "currency", currency: "BRL", maximumFractionDigits: 0
+    });
+
+    function updateSim(val) {
+      const daily = Number(val);
+      outDaily.textContent = fmtBRL(daily) + " / dia";
+      outWeekly.textContent = fmtBRL(daily * 7);
+      outMonthly.textContent = fmtBRL(daily * 28); // 4 semanas explícitas
+      presets.forEach((btn) => {
+        btn.setAttribute("aria-pressed", Number(btn.dataset.val) === daily ? "true" : "false");
+      });
+    }
+
+    slider.addEventListener("input", (e) => updateSim(e.target.value));
+    presets.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        slider.value = btn.dataset.val;
+        updateSim(btn.dataset.val);
+      });
+    });
+    updateSim(slider.value);
+
+    document.querySelectorAll(".faq-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        const panel = document.getElementById(btn.getAttribute("aria-controls"));
+        btn.setAttribute("aria-expanded", String(!expanded));
+        if (panel) panel.hidden = expanded;
+      });
+    });
+
+    const headerEl = document.getElementById("topHeader");
+    const ctaSection = document.getElementById("aprovar");
+    if ("IntersectionObserver" in window && ctaSection && headerEl) {
+      const headerObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => { headerEl.classList.toggle("is-light", entry.isIntersecting); });
+      }, { rootMargin: "-40px 0px -85% 0px", threshold: 0 });
+      headerObs.observe(ctaSection);
+    }
+  </script>
+</body>
+</html>
