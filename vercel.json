@@ -104,6 +104,15 @@
                                     ]
                     },
                     {
+                        "source":  "/proposta/med-surf-7k4m2",
+                        "headers":  [
+                                        {
+                                            "key":  "X-Robots-Tag",
+                                            "value":  "noindex, nofollow, noarchive"
+                                        }
+                                    ]
+                    },
+                    {
                         "source":  "/proposta/recanto-aroeira-k7m2",
                         "headers":  [
                                         {
@@ -132,6 +141,14 @@
                     }
                 ],
     "rewrites":  [
+                     {
+                         "source":  "/proposta/med-surf-7k4m2",
+                         "destination":  "/proposta/med-surf-7k4m2/index.html"
+                     },
+                     {
+                         "source":  "/proposta/med-surf-7k4m2/",
+                         "destination":  "/proposta/med-surf-7k4m2/index.html"
+                     },
                      {
                          "source":  "/proposta/recanto-aroeira-k7m2",
                          "destination":  "/proposta/recanto-aroeira-k7m2/index.html"
