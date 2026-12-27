@@ -210,9 +210,61 @@
                     "value": "noindex, nofollow, noarchive"
                 }
             ]
+        },
+        {
+            "source": "/proposta/luiz-p9r4k",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/luiz-p9r4k/",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/lavanderia-3-marias-m7v3x",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/lavanderia-3-marias-m7v3x/",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
         }
     ],
     "rewrites": [
+        {
+            "source": "/proposta/lavanderia-3-marias-m7v3x/",
+            "destination": "/proposta/lavanderia-3-marias-m7v3x/index.html"
+        },
+        {
+            "source": "/proposta/lavanderia-3-marias-m7v3x",
+            "destination": "/proposta/lavanderia-3-marias-m7v3x/index.html"
+        },
+        {
+            "source": "/proposta/luiz-p9r4k/",
+            "destination": "/proposta/luiz-p9r4k/index.html"
+        },
+        {
+            "source": "/proposta/luiz-p9r4k",
+            "destination": "/proposta/luiz-p9r4k/index.html"
+        },
         {
             "source": "/proposta/med-surf-7k4m2",
             "destination": "/proposta/med-surf-7k4m2/index.html"
