@@ -246,9 +246,35 @@
                     "value": "noindex, nofollow, noarchive"
                 }
             ]
+        },
+        {
+            "source": "/proposta/pousada-cardoso-c8n4v",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/pousada-cardoso-c8n4v/",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
         }
     ],
     "rewrites": [
+        {
+            "source": "/proposta/pousada-cardoso-c8n4v/",
+            "destination": "/proposta/pousada-cardoso-c8n4v/index.html"
+        },
+        {
+            "source": "/proposta/pousada-cardoso-c8n4v",
+            "destination": "/proposta/pousada-cardoso-c8n4v/index.html"
+        },
         {
             "source": "/proposta/lavanderia-3-marias-m7v3x/",
             "destination": "/proposta/lavanderia-3-marias-m7v3x/index.html"
