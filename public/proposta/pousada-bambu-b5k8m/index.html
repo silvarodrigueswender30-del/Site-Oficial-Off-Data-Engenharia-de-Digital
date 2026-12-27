@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#044AB3" />
+  <base href="/proposta/pousada-bambu-b5k8m/" />
+  <title>Proposta Comercial · Pousada Bambú (Ubatuba - SP) | Off Data</title>
+  <meta name="description" content="Proposta comercial preparada pela Off Data Engenharia Digital para a Pousada Bambú em Ubatuba - SP." />
+  <link rel="icon" href="assets/logo-off.svg" type="image/svg+xml" />
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/PPNeueMontreal-Medium.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital,wght@0,400;1,400&display=swap" /></noscript>
+
+  <style>
+    @font-face { font-family: 'PP Neue Montreal'; src: url('assets/fonts/PPNeueMontreal-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'PP Neue Montreal'; src: url('assets/fonts/PPNeueMontreal-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    :root {
+      --blue: #044AB3;
+      --blue-soft: #EEF4FF;
+      --blue-border: #C7D9F8;
+      --surface-light: #FFFFFF;
+      --surface-alt: #F6F8FC;
+      --ink-dark: #141B29;
+      --ink-body: #2C374B;
+      --ink-muted: #526077;
+      --ok-bg: #ECFDF3;
+      --ok-border: #A6F4C5;
+      --ok-text: #027A48;
+      --warn-bg: #FFFAEB;
+      --warn-border: #FEDF89;
+      --warn-text: #B54708;
+      --danger-bg: #FEF3F2;
+      --danger-border: #FDA29B;
+      --danger-text: #B42318;
+      --danger-body: #7A271A;
+      --font-main: 'PP Neue Montreal', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'Fragment Mono', ui-monospace, 'Courier New', monospace;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 17px; overflow-x: clip; }
+    body { font-family: var(--font-main); font-weight: 400; line-height: 1.6; color: var(--ink-body); background-color: var(--surface-light); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; height: auto; }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .container { width: min(1240px, 100% - 3rem); margin-inline: auto; }
+    @media (max-width: 767px) { html { font-size: 16px; } .container { width: min(1240px, 100% - 1.75rem); } }
+
+    .header { position: fixed; inset: 0 0 auto 0; z-index: 90; padding: 0.75rem 0; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid #E2E8F0; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; }
+    .brand-link { display: inline-flex; align-items: center; gap: 0.625rem; min-height: 44px; font-weight: 500; font-size: 1rem; color: var(--blue); white-space: nowrap; }
+    .brand-logo-off { width: 24px; height: 25px; flex-shrink: 0; }
+    .header-nav { display: flex; align-items: center; gap: 0.25rem; }
+    .header-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 500; color: var(--ink-body); }
+    .header-nav a:hover { background-color: var(--blue-soft); color: var(--blue); }
+    .header-pill-client { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; padding: 0.45rem 0.75rem; border-radius: var(--radius-sm); background: var(--blue-soft); color: var(--blue); border: 1px solid var(--blue-border); white-space: nowrap; }
+    @media (max-width: 960px) { .header-nav { display: none; } }
+
+    .section-tag { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.03em; text-transform: uppercase; color: var(--blue); }
+    .cube-tag { width: 0.6rem; height: 0.6rem; background-color: var(--blue); display: inline-block; flex-shrink: 0; }
+
+    .button { display: inline-flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 50px; padding: 0.35rem 0.35rem 0.35rem 1.25rem; border-radius: var(--radius-sm); background-color: var(--blue); color: #FFFFFF; font-family: var(--font-main); font-size: 0.98rem; font-weight: 500; border: 1px solid transparent; cursor: pointer; transition: transform 240ms var(--ease-spring), opacity 240ms var(--ease-spring); }
+    .button:hover { opacity: 0.94; transform: translateY(-1px); }
+    .arrow-box { width: 40px; height: 40px; border-radius: 4px; background-color: #FFFFFF; color: var(--blue); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .arrow-box svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .button--ghost { background-color: #FFFFFF; color: var(--blue); border: 1.5px solid var(--blue); padding: 0.35rem 1.25rem; gap: 0.625rem; }
+    .button--ghost:hover { background-color: var(--blue-soft); }
+
+    section { padding: 4.5rem 0; }
+    .section--alt { background-color: var(--surface-alt); border-top: 1px solid #E5ECF6; border-bottom: 1px solid #E5ECF6; }
+    .section--blue-soft { background-color: var(--blue-soft); border-top: 1px solid var(--blue-border); border-bottom: 1px solid var(--blue-border); }
+
+    h1, h2, h3 { font-family: var(--font-main); font-weight: 500; letter-spacing: -0.02em; line-height: 1.12; color: var(--ink-dark); }
+    .section-head { max-width: 52rem; margin-bottom: 2.25rem; }
+    .section-head h2 { font-size: clamp(1.75rem, 3.4vw, 2.7rem); margin-top: 0.65rem; }
+    .section-lead { font-size: clamp(1rem, 1.2vw, 1.12rem); color: var(--ink-muted); margin-top: 0.75rem; max-width: 62ch; }
+
+    /* HERO CLARO E CONVIDATIVO */
+    .hero { padding: 7.5rem 0 4.25rem; background: linear-gradient(180deg, #F3F7FF 0%, #FFFFFF 100%); border-bottom: 1px solid #E2E8F0; }
+    .hero-grid { display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 2.25rem; align-items: start; }
+    .hero-badge { display: inline-flex; align-items: center; padding: 0.45rem 0.85rem; border-radius: var(--radius-sm); background: #FFFFFF; border: 1px solid var(--blue-border); color: var(--blue); font-family: var(--font-mono); font-size: 0.76rem; text-transform: uppercase; margin-bottom: 1.15rem; }
+    .hero h1 { font-size: clamp(1.95rem, 3.8vw, 3.15rem); color: var(--ink-dark); }
+    .hero-desc { margin-top: 1.15rem; font-size: 1.08rem; color: var(--ink-body); max-width: 56ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.75rem; }
+    .hero-spec-box { background: #FFFFFF; border: 1.5px solid var(--blue-border); border-radius: var(--radius-md); padding: 1.5rem; box-shadow: 0 10px 28px rgba(4, 74, 179, 0.06); }
+    .hero-spec-title { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--blue); margin-bottom: 0.9rem; }
+    .spec-list { list-style: none; display: grid; gap: 0.7rem; }
+    .spec-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-top: 0.7rem; border-top: 1px solid #E5ECF6; font-size: 0.94rem; }
+    .spec-list li:first-child { padding-top: 0; border-top: 0; }
+    .spec-list span { color: var(--ink-muted); font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; }
+    .spec-list strong { font-weight: 500; color: var(--ink-dark); text-align: right; }
+    @media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+
+    .good-banner { background: var(--ok-bg); border: 1px solid var(--ok-border); border-radius: var(--radius-md); padding: 1.35rem 1.5rem; margin-bottom: 1.75rem; }
+    .good-banner h3 { font-size: 1.2rem; color: var(--ok-text); margin-bottom: 0.35rem; }
+    .good-banner p { color: #164E33; font-size: 0.98rem; }
+
+    .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    .card { background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-md); padding: 1.65rem; display: flex; flex-direction: column; gap: 0.65rem; }
+    .card-kicker { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--blue); }
+    .card h3 { font-size: 1.2rem; color: var(--ink-dark); }
+    .card p { font-size: 0.95rem; color: var(--ink-body); }
+    @media (max-width: 960px) { .cards-3 { grid-template-columns: 1fr; } }
+
+    .ota-panel { margin-top: 1.75rem; display: grid; grid-template-columns: 1fr 1.1fr; gap: 1.5rem; align-items: start; }
+    .print-figure { background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-md); overflow: hidden; }
+    .print-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: left top; }
+    .print-figure figcaption { padding: 0.95rem 1.15rem; font-size: 0.9rem; color: var(--ink-muted); border-top: 1px solid #E5ECF6; }
+    .print-figure figcaption strong { display: block; color: var(--ink-dark); margin-bottom: 0.2rem; }
+
+    .compare-table { background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-md); overflow: hidden; }
+    .compare-row { display: grid; grid-template-columns: 1fr 1fr 1fr; border-top: 1px solid #E5ECF6; }
+    .compare-row:first-child { border-top: 0; background: var(--blue); color: #FFFFFF; font-weight: 500; }
+    .compare-row > div { padding: 0.95rem 1rem; font-size: 0.92rem; }
+    .compare-row:not(:first-child) > div:first-child { font-weight: 500; color: var(--ink-dark); }
+    .compare-row:not(:first-child) > div:nth-child(2) { color: var(--ink-muted); }
+    .compare-row:not(:first-child) > div:nth-child(3) { color: var(--blue); font-weight: 500; }
+    @media (max-width: 960px) { .ota-panel { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .compare-row { grid-template-columns: 1fr; } .compare-row:first-child { display: none; } }
+
+    .scope-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .check-list { list-style: none; display: grid; gap: 0.65rem; margin-top: 0.5rem; }
+    .check-list li { position: relative; padding-left: 1.25rem; font-size: 0.95rem; color: var(--ink-body); }
+    .check-list li::before { content: ""; position: absolute; left: 0; top: 0.58rem; width: 7px; height: 7px; border-radius: 2px; background-color: var(--blue); }
+    @media (max-width: 900px) { .scope-grid { grid-template-columns: 1fr; } }
+
+    .pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; align-items: stretch; }
+    .price-card { background: #FFFFFF; border: 1.5px solid #DCE5F2; border-radius: var(--radius-md); padding: 2rem; display: flex; flex-direction: column; gap: 1rem; }
+    .price-card--featured { border-color: var(--blue); box-shadow: 0 12px 30px rgba(4, 74, 179, 0.08); }
+    .price-tag { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--blue); }
+    .price-card h3 { font-size: 1.45rem; }
+    .price-old { font-family: var(--font-mono); font-size: 0.9rem; color: var(--ink-muted); text-decoration: line-through; }
+    .price-value { font-size: clamp(2.1rem, 3.2vw, 2.85rem); font-weight: 500; color: var(--blue); line-height: 1; display: flex; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
+    .price-value small { font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; color: var(--ink-muted); }
+    .gift-box { margin-top: auto; padding: 1rem; border-radius: var(--radius-sm); background: var(--blue-soft); border: 1px solid var(--blue-border); font-size: 0.92rem; color: var(--ink-dark); }
+    .gift-box strong { display: block; font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--blue); margin-bottom: 0.2rem; }
+    @media (max-width: 960px) { .pricing-grid { grid-template-columns: 1fr; } }
+
+    .summary-strip { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.75rem; }
+    .summary-tile { background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-sm); padding: 1rem; }
+    .summary-tile--accent { border: 2px solid var(--blue); background: var(--blue-soft); }
+    .summary-tile span { display: block; font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; color: var(--blue); margin-bottom: 0.25rem; }
+    .summary-tile strong { display: block; font-size: 1.3rem; font-weight: 500; color: var(--ink-dark); }
+    .summary-tile small { display: block; font-size: 0.78rem; color: var(--ink-muted); margin-top: 0.2rem; }
+    @media (max-width: 1020px) { .summary-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .summary-strip { grid-template-columns: 1fr; } }
+
+    .budget-panel { margin-top: 1.5rem; background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-md); padding: 2rem; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 2rem; align-items: center; }
+    .sim-box { background: var(--surface-alt); border: 1px solid #DCE5F2; border-radius: var(--radius-md); padding: 1.5rem; }
+    .sim-label-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.6rem; }
+    .sim-label-row output { font-family: var(--font-mono); font-size: 1.05rem; color: var(--blue); font-weight: 500; }
+    input[type="range"] { width: 100%; min-height: 44px; height: 44px; cursor: pointer; accent-color: var(--blue); }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 1rem; }
+    .sim-preset { min-height: 44px; padding: 0 0.875rem; border-radius: var(--radius-sm); border: 1px solid #CBD5E1; background: #FFFFFF; color: var(--ink-dark); font-family: var(--font-mono); font-size: 0.78rem; cursor: pointer; }
+    .sim-preset[aria-pressed="true"], .sim-preset:hover { background: var(--blue); color: #FFFFFF; border-color: var(--blue); }
+    .sim-outputs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+    .sim-metric { background: #FFFFFF; border: 1px solid var(--blue-border); border-radius: var(--radius-sm); padding: 0.85rem; }
+    .sim-metric span { display: block; font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: var(--ink-muted); }
+    .sim-metric strong { display: block; font-size: 1.4rem; font-weight: 500; color: var(--blue); margin-top: 0.2rem; }
+    .sim-disclaimer { margin-top: 0.85rem; font-size: 0.84rem; color: var(--ink-muted); }
+    @media (max-width: 960px) { .budget-panel { grid-template-columns: 1fr; padding: 1.5rem; } }
+
+    .safety-box { background-color: var(--danger-bg); border: 2px solid var(--danger-border); border-left: 6px solid var(--danger-text); border-radius: var(--radius-md); padding: 2rem; color: var(--danger-body); }
+    .safety-head { display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.15rem; }
+    .safety-icon { width: 46px; height: 46px; border-radius: 50%; background-color: #FEE4E2; border: 1px solid var(--danger-border); color: var(--danger-text); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .safety-kicker { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; color: var(--danger-text); display: block; margin-bottom: 0.2rem; }
+    .safety-box h2 { font-size: clamp(1.35rem, 2.5vw, 1.95rem); color: var(--danger-text); }
+    .safety-list { list-style: none; display: grid; gap: 0.8rem; }
+    .safety-list li { position: relative; padding-left: 1.3rem; font-size: 0.98rem; color: var(--danger-body); }
+    .safety-list li::before { content: ""; position: absolute; left: 0; top: 0.62rem; width: 8px; height: 8px; border-radius: 50%; background-color: var(--danger-text); }
+
+    .timeline { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; }
+    .step-card { background: #FFFFFF; border: 1px solid #DCE5F2; border-radius: var(--radius-md); padding: 1.35rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .step-when { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: var(--blue); }
+    .step-card h3 { font-size: 1.08rem; }
+    .step-card p { font-size: 0.9rem; color: var(--ink-muted); }
+    .honesty-note { margin-top: 1.5rem; padding: 1.25rem 1.5rem; border-radius: var(--radius-sm); background: var(--warn-bg); border: 1px solid var(--warn-border); color: #78350F; font-size: 0.94rem; }
+    @media (max-width: 1080px) { .timeline { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .timeline { grid-template-columns: 1fr; } }
+
+    .faq-list { max-width: 54rem; border-top: 1px solid #DCE5F2; }
+    .faq-item { border-bottom: 1px solid #DCE5F2; }
+    .faq-btn { width: 100%; min-height: 56px; padding: 1.15rem 0; background: transparent; border: 0; color: var(--ink-dark); font-family: var(--font-main); font-size: 1.06rem; font-weight: 500; text-align: left; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .faq-num { font-family: var(--font-mono); font-size: 0.76rem; color: var(--blue); margin-right: 0.75rem; flex-shrink: 0; }
+    .faq-q-text { flex: 1; }
+    .faq-icon { width: 32px; height: 32px; border-radius: var(--radius-sm); border: 1px solid #CBD5E1; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; font-family: var(--font-mono); color: var(--blue); }
+    .faq-btn[aria-expanded="true"] .faq-icon { background-color: var(--blue); color: #FFFFFF; border-color: var(--blue); transform: rotate(45deg); }
+    .faq-panel { padding: 0 0 1.2rem 2.2rem; color: var(--ink-body); font-size: 0.95rem; max-width: 64ch; }
+    .faq-panel[hidden] { display: none; }
+    @media (max-width: 640px) { .faq-panel { padding-left: 0; } }
+
+    .cta-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2.25rem; align-items: center; }
+    .cta-summary { background: #FFFFFF; border: 1.5px solid var(--blue-border); border-radius: var(--radius-md); padding: 1.75rem; }
+    .cta-summary h3 { font-size: 1.15rem; color: var(--blue); margin-bottom: 0.85rem; }
+    .cta-summary ul { list-style: none; display: grid; gap: 0.6rem; font-size: 0.94rem; color: var(--ink-body); }
+    @media (max-width: 900px) { .cta-grid { grid-template-columns: 1fr; } }
+
+    .footer { background-color: var(--surface-alt); color: var(--ink-muted); padding: 2.25rem 0; border-top: 1px solid #E2E8F0; font-size: 0.88rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+    .footer-brand { display: inline-flex; align-items: center; gap: 0.625rem; color: var(--blue); font-weight: 500; }
+    .footer-brand a { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Off Data Engenharia Digital">
+        <img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="24" height="25" />
+        <span>Off Data</span>
+      </a>
+      <nav class="header-nav" aria-label="Navegação da proposta">
+        <a href="#diagnostico">Diagnóstico</a>
+        <a href="#escopo">O que faremos</a>
+        <a href="#investimento">Investimento</a>
+        <a href="#seguranca">Segurança</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <span class="header-pill-client">Proposta · Pousada Bambú</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">Proposta para a Pousada Bambú · Rio da Prata, Ubatuba - SP</div>
+          <h1>A Pousada Bambú já tem 88 avaliações no Google, mas ainda não tem site próprio — quem pesquisa acaba pagando comissão nas plataformas.</h1>
+          <p class="hero-desc">
+            Com nota 4,5 no Google Maps, a pousada já conquistou a confiança de quem se hospeda. Porém, sem um site oficial ligado à ficha do Google, o interessado vai direto para a Booking ou Tripadvisor. Nosso foco é simples: criar seu site próprio em 5 dias para transformar buscas em <strong>reservas diretas no WhatsApp e mais lucro por diária</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#investimento" class="button">
+              <span>Ver investimento e retorno</span>
+              <span class="arrow-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg></span>
+            </a>
+            <a href="#aprovar" class="button button--ghost" data-wa="Olá! Vi a proposta da Pousada Bambú e quero conversar.">
+              <span>Falar no WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-spec-box" aria-label="Resumo da auditoria">
+          <div class="hero-spec-title">// Raio-X Atual (27/12/2026)</div>
+          <ul class="spec-list">
+            <li><span>Google Maps</span><strong>4,5 ★ (88 avaliações)</strong></li>
+            <li><span>Site oficial no Maps</span><strong>Não cadastrado</strong></li>
+            <li><span>OTAs na ficha</span><strong>Booking e Tripadvisor</strong></li>
+            <li><span>Entrega do site</span><strong>5 dias (estimativa)</strong></li>
+            <li><span>Localização</span><strong>Rio da Prata · Ubatuba</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="diagnostico">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Diagnóstico claro · 27/12/2026</span>
+          <h2>O que a Pousada Bambú já tem de forte e onde está perdendo margem</h2>
+          <p class="section-lead">Sem complicação técnica: o hóspede já confia na pousada, mas hoje falta o caminho direto para ele fechar com você sem intermediário.</p>
+        </div>
+
+        <div class="good-banner">
+          <h3>Base sólida no Google Maps: 4,5 estrelas em 88 avaliações</h3>
+          <p>Das 88 avaliações, 66 são nota máxima (5 estrelas). Isso mostra que a hospedagem entrega qualidade. O que falta agora é a vitrine própria para o cliente reservar direto no seu WhatsApp.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="card">
+            <span class="card-kicker">01 · Oportunidade imediata</span>
+            <h3>Sem site ligado ao Google</h3>
+            <p>Na ficha do Google Maps, o botão ainda aparece como <em>"Adicionar website"</em>. Sem site próprio, o turista clica nos links da Booking ou do Tripadvisor.</p>
+          </article>
+          <article class="card">
+            <span class="card-kicker">02 · Mais margem por reserva</span>
+            <h3>Reserva direta no WhatsApp</h3>
+            <p>Cada diária fechada direto pelo seu WhatsApp evita comissão de plataforma e aumenta o lucro líquido da pousada.</p>
+          </article>
+          <article class="card">
+            <span class="card-kicker">03 · Presença contínua</span>
+            <h3>Google + Instagram organizados</h3>
+            <p>Com o site novo no ar, organizamos a ficha do Google e mantemos o Instagram ativo toda semana para atrair hóspedes o ano todo.</p>
+          </article>
+        </div>
+
+        <div class="ota-panel">
+          <figure class="print-figure">
+            <img src="assets/prints/google-maps-bambu.png" alt="Ficha da Pousada Bambú no Google Maps com 4,5 estrelas e 88 avaliações" width="960" height="720" loading="lazy" />
+            <figcaption><strong>Google Maps (27/12/2026) · 4,5 ★ (88 avaliações)</strong>Ficha sem site oficial cadastrado ("Adicionar website"), exibindo Booking.com e Tripadvisor.</figcaption>
+          </figure>
+
+          <div class="compare-table">
+            <div class="compare-row"><div>Ponto</div><div>Hoje (sem site próprio)</div><div>Com Site Novo + Anúncios</div></div>
+            <div class="compare-row"><div>Ficha do Google</div><div>Sem site oficial vinculado</div><div>Site oficial ligado direto ao Perfil</div></div>
+            <div class="compare-row"><div>Caminho da reserva</div><div>Hóspede vai para Booking/Tripadvisor</div><div>Botões diretos para o seu WhatsApp</div></div>
+            <div class="compare-row"><div>Lucro por diária</div><div>Desconto de comissão de plataforma</div><div>Reserva direta tratada com você</div></div>
+            <div class="compare-row"><div>Novos clientes</div><div>Depende só de busca orgânica</div><div>Anúncios levando interessados ao WhatsApp</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--alt" id="escopo">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> O que vamos fazer</span>
+          <h2>Estrutura completa para gerar reservas diretas</h2>
+          <p class="section-lead">Tudo pensado para ser simples de acompanhar, com propriedade total do site e das contas no seu nome.</p>
+        </div>
+
+        <div class="scope-grid">
+          <article class="card">
+            <span class="card-kicker">Frente 01 · Site Novo em 5 Dias + Bônus Google Maps</span>
+            <h3>Site próprio claro e rápido no celular</h3>
+            <p>Criamos um site leve, fácil de ler e focado em levar o hóspede para conversar no WhatsApp da Pousada Bambú.</p>
+            <ul class="check-list">
+              <li><strong>Entrega em 5 dias (estimativa):</strong> após receber fotos e informações dos quartos</li>
+              <li>Apresentação clara das acomodações, localização em Ubatuba e avaliações reais</li>
+              <li><strong>Brinde — 2 meses de Perfil Google (Maps):</strong> vinculação do site, atualização de fotos e apoio para aparecer melhor nas buscas e no Maps</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="card-kicker">Frente 02 · Anúncios no Meta + Bônus Social Media</span>
+            <h3>Anúncios para WhatsApp + Instagram ativo</h3>
+            <p>Campanhas no Facebook e Instagram levando casais e famílias direto para pedir orçamento no seu WhatsApp.</p>
+            <ul class="check-list">
+              <li>Acompanhamento diário dos anúncios e painel semanal com valor investido, resultados e comprovantes da Meta</li>
+              <li>Conta de anúncios sua: entro como parceiro no Meta, sem pedir sua senha</li>
+              <li><strong>Brinde — 2 meses de social media no Instagram:</strong> publicações e vídeos profissionais com as fotos e vídeos que você enviar</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--blue-soft" id="investimento">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Investimento · Pousada Bambú</span>
+          <h2>Valores transparentes e retorno claro</h2>
+          <p class="section-lead">Site em pagamento único, condição reduzida nos 3 primeiros meses de anúncios e 2 meses de bônus a R$ 0,00.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card price-card--featured">
+            <span class="price-tag">01 · Criação do site novo (Prazo: 5 dias)</span>
+            <h3>Site Novo Profissional</h3>
+            <div class="price-value">R$ 585,00 <small>pagamento único</small></div>
+            <ul class="check-list">
+              <li>Site novo completo, rápido no celular e desenhado para gerar reservas diretas</li>
+              <li>Vinculado diretamente à ficha da Pousada Bambú no Google Maps</li>
+              <li>Domínio e site no nome da pousada</li>
+            </ul>
+            <div class="gift-box">
+              <strong>Bônus incluso · R$ 0,00</strong>
+              2 meses de gerenciamento do Perfil da Empresa no Google (Google Maps) para ajudar o site e a pousada a aparecerem melhor nas buscas e no Maps.
+            </div>
+          </article>
+
+          <article class="price-card">
+            <span class="price-tag">02 · Gestão mensal de tráfego</span>
+            <h3>Gerenciamento de Anúncios</h3>
+            <div class="price-old">Valor padrão: R$ 630,00 / mês</div>
+            <div class="price-value">R$ 480,00 <small>/ mês nos 3 primeiros meses</small></div>
+            <ul class="check-list">
+              <li>Condição especial de <strong>R$ 480,00/mês nos 3 primeiros meses</strong> (após o 3º mês, R$ 630,00/mês)</li>
+              <li>Campanhas no Facebook e Instagram focadas em conversas no WhatsApp</li>
+              <li>Acompanhamento diário e painel semanal com comprovantes da Meta</li>
+            </ul>
+            <div class="gift-box">
+              <strong>Bônus incluso · R$ 0,00</strong>
+              2 meses de social media no Instagram com publicações e vídeos semanais.
+            </div>
+          </article>
+        </div>
+
+        <div class="summary-strip">
+          <div class="summary-tile"><span>Para começar</span><strong>R$ 585,00</strong><small>Site (pagamento único)</small></div>
+          <div class="summary-tile"><span>Mês 1</span><strong>R$ 1.625,00</strong><small>585 + 480 + 560 (4 sem.)</small></div>
+          <div class="summary-tile"><span>Mês 2</span><strong>R$ 1.040,00</strong><small>480 + 560 (4 sem.)</small></div>
+          <div class="summary-tile summary-tile--accent"><span>Total 2 primeiros meses</span><strong>R$ 2.665,00</strong><small>Inclui site; verba é do cliente</small></div>
+          <div class="summary-tile"><span>Mês 3</span><strong>R$ 1.040,00</strong><small>480 + verba · Mês 4+: 630 + verba</small></div>
+        </div>
+
+        <div class="budget-panel" id="simulador">
+          <div>
+            <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Verba dos anúncios (separada)</span>
+            <h3 style="font-size:1.45rem;margin-top:0.5rem;">Verba semanal com controle total</h3>
+            <p style="margin-top:0.6rem;color:var(--ink-body);">A verba paga às plataformas de anúncio é separada do gerenciamento mensal. Referência sugerida: <strong>R$ 20,00/dia (R$ 140,00/semana; R$ 560,00 em 4 semanas)</strong>. Em meses com 5 semanas, há 1 semana de verba a mais (R$ 700,00).</p>
+          </div>
+          <div class="sim-box">
+            <div class="sim-label-row"><label for="dailyBudget"><strong>Simulador de verba diária</strong></label><output id="outDaily" for="dailyBudget">R$ 20 / dia</output></div>
+            <input id="dailyBudget" type="range" min="15" max="100" step="5" value="20" aria-label="Escolher verba diária de anúncios em reais" />
+            <div class="sim-presets" role="group" aria-label="Valores rápidos de verba diária">
+              <button type="button" class="sim-preset" data-val="20" aria-pressed="true">R$ 20/dia (Ref.)</button>
+              <button type="button" class="sim-preset" data-val="35" aria-pressed="false">R$ 35/dia</button>
+              <button type="button" class="sim-preset" data-val="50" aria-pressed="false">R$ 50/dia</button>
+            </div>
+            <div class="sim-outputs" aria-live="polite">
+              <div class="sim-metric"><span>Semana (7 dias)</span><strong id="outWeekly">R$ 140,00</strong></div>
+              <div class="sim-metric"><span>Mês (4 semanas)</span><strong id="outMonthly">R$ 560,00</strong></div>
+            </div>
+            <p class="sim-disclaimer">Esta simulação calcula <strong>apenas a verba dos anúncios</strong> e não inclui o gerenciamento mensal (R$ 480,00/mês nos 3 primeiros meses).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="seguranca" aria-labelledby="seguranca-titulo">
+      <div class="container">
+        <div class="safety-box">
+          <div class="safety-head">
+            <span class="safety-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <div><span class="safety-kicker">Aviso importante · Compromisso transparente</span><h2 id="seguranca-titulo">Segurança para você começar: sem contrato nos 2 primeiros meses</h2></div>
+          </div>
+          <ul class="safety-list">
+            <li>Nos 2 primeiros meses não há contrato: você acompanha o trabalho e os resultados no painel semanal.</li>
+            <li>Se quiser encerrar nesse período, basta me avisar por mensagem com 1 semana e meia (10 dias) de antecedência.</li>
+            <li>Depois dos 2 meses, se você decidir continuar, assinamos um contrato de 3 meses, com base no que você acompanhou.</li>
+            <li>Verba de anúncios: a verba é semanal e só é enviada se você quiser seguir; a verba já enviada e utilizada pela campanha não é reembolsável.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--alt" id="como-funciona">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Passo a passo</span>
+          <h2>Como funciona na prática</h2>
+          <p class="section-lead">Os prazos abaixo são uma <strong>estimativa</strong> e começam após recebermos fotos e informações da pousada.</p>
+        </div>
+        <div class="timeline">
+          <article class="step-card"><span class="step-when">Dias 1 a 2</span><h3>Alinhamento e fotos</h3><p>Recebemos fotos dos quartos, café e áreas da pousada, além dos acessos.</p></article>
+          <article class="step-card"><span class="step-when">Até Dia 5</span><h3>Site novo no ar</h3><p>Publicação do site próprio ligado ao WhatsApp da Pousada Bambú.</p></article>
+          <article class="step-card"><span class="step-when">Semana 1</span><h3>Perfil Google</h3><p>Vinculamos o site ao Google Maps e iniciamos os 2 meses de bônus.</p></article>
+          <article class="step-card"><span class="step-when">Semana 2+</span><h3>Anúncios + painel</h3><p>Ativamos os anúncios com verba semanal e entregamos painel toda semana.</p></article>
+          <article class="step-card"><span class="step-when">2 meses bônus</span><h3>Instagram ativo</h3><p>Publicações e vídeos semanais com o material que você enviar.</p></article>
+        </div>
+        <div class="honesty-note"><strong>Transparência sobre resultados:</strong> trabalhamos para o site e o perfil aparecerem melhor nas buscas e no Maps e para gerar conversas de reserva direta no WhatsApp. Não prometemos posição fixa no Google nem número garantido de diárias, pois os resultados dependem de concorrência, avaliações, temporada, orçamento e tempo.</div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Dúvidas comuns</span>
+          <h2>Perguntas frequentes</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="true" aria-controls="faq-1" id="faq-btn-1"><span class="faq-num">01</span><span class="faq-q-text">Preciso pagar verba de anúncios toda semana?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1">Só enquanto quiser manter os anúncios ativos. Você envia a verba semanal (referência de R$ 20,00/dia = R$ 140,00/semana) e enviamos o painel com comprovantes da Meta.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2"><span class="faq-num">02</span><span class="faq-q-text">Posso parar se não quiser continuar?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>Sim. Nos 2 primeiros meses não há contrato: basta avisar por mensagem com 1 semana e meia (10 dias) de antecedência.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3"><span class="faq-num">03</span><span class="faq-q-text">Vocês pedem minha senha do Instagram ou do Facebook?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>Não. A conta de anúncios é sua e eu entro como parceiro no Gerenciador de Negócios da Meta, sem pedir senha.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4"><span class="faq-num">04</span><span class="faq-q-text">O site novo é meu?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>Sim. O site novo (R$ 585,00 em pagamento único) pertence integralmente à Pousada Bambú.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5"><span class="faq-num">05</span><span class="faq-q-text">Vocês garantem topo do Google ou número exato de reservas?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>Não. Trabalhamos para o site e o perfil aparecerem melhor nas buscas e no Maps, mas o resultado depende de concorrência, avaliações, temporada, orçamento e tempo.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6"><span class="faq-num">06</span><span class="faq-q-text">Como acompanho o investimento e os resultados?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" hidden>Acompanho os anúncios todo dia e envio um painel semanal com valor investido, resultados e comprovantes da Meta.</div></div>
+          <div class="faq-item"><button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-7" id="faq-btn-7"><span class="faq-num">07</span><span class="faq-q-text">O que acontece depois dos 2 meses de bônus?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-panel" id="faq-7" role="region" aria-labelledby="faq-btn-7" hidden>Ao concluir os 2 meses gratuitos de Perfil Google e social media no Instagram, apresentamos uma oferta opcional para você decidir se deseja continuar.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--blue-soft" id="aprovar">
+      <div class="container cta-grid">
+        <div>
+          <span class="section-tag"><span class="cube-tag" aria-hidden="true"></span> Próximo passo</span>
+          <h2 style="font-size:clamp(1.9rem,3.6vw,2.85rem);margin-top:0.65rem;">Vamos colocar o site da Pousada Bambú no ar em 5 dias e gerar reservas diretas.</h2>
+          <p class="section-lead">Aprovando pelo WhatsApp, já alinhamos as fotos e colocamos o site no ar.</p>
+          <div class="hero-actions">
+            <a href="#" class="button" data-wa="Olá! Vi a proposta da Pousada Bambú e quero aprovar para começarmos.">
+              <span>Aprovar proposta</span>
+              <span class="arrow-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"/></svg></span>
+            </a>
+            <a href="proposta-pousada-bambu.pdf" download class="button button--ghost"><span>Baixar PDF</span></a>
+          </div>
+        </div>
+
+        <aside class="cta-summary" aria-label="Resumo financeiro">
+          <h3>Resumo da proposta</h3>
+          <ul>
+            <li><strong>Site novo profissional (5 dias):</strong> <strong>R$ 585,00</strong> (pagamento único) + brinde 2 meses de Google Maps</li>
+            <li><strong>Gerenciamento de anúncios:</strong> <strong>R$ 480,00/mês</strong> nos 3 primeiros meses (de R$ 630,00) + brinde 2 meses de social media</li>
+            <li><strong>Verba dos anúncios:</strong> referência R$ 20,00/dia (R$ 140,00/semana; R$ 560,00 em 4 semanas)</li>
+            <li><strong>Mês 1:</strong> R$ 1.625,00 · <strong>Mês 2:</strong> R$ 1.040,00 · <strong>Total 2 meses:</strong> R$ 2.665,00</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><img src="assets/logo-off.svg" alt="Off Data" class="brand-logo-off" width="22" height="23" /><span>Off Data Engenharia Digital · <a href="https://www.offdata.digital/">offdata.digital</a></span></div>
+      <span>Proposta confidencial preparada para Pousada Bambú · Ubatuba, SP</span>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "5534992362596";
+    document.querySelectorAll("[data-wa]").forEach((el) => {
+      const msg = el.getAttribute("data-wa") || "Olá! Vi a proposta da Pousada Bambú.";
+      el.setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg));
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    });
+    const slider = document.getElementById("dailyBudget");
+    const outDaily = document.getElementById("outDaily");
+    const outWeekly = document.getElementById("outWeekly");
+    const outMonthly = document.getElementById("outMonthly");
+    const presets = document.querySelectorAll(".sim-preset");
+    const fmtBRL = (val) => val.toLocaleString("pt-BR", { style: "currency", currency: "BRL", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    function updateSim(val) {
+      const daily = Number(val);
+      outDaily.textContent = daily.toLocaleString("pt-BR", { style: "currency", currency: "BRL", maximumFractionDigits: 0 }) + " / dia";
+      outWeekly.textContent = fmtBRL(daily * 7);
+      outMonthly.textContent = fmtBRL(daily * 28);
+      presets.forEach((btn) => btn.setAttribute("aria-pressed", Number(btn.dataset.val) === daily ? "true" : "false"));
+    }
+    slider.addEventListener("input", (e) => updateSim(e.target.value));
+    presets.forEach((btn) => btn.addEventListener("click", () => { slider.value = btn.dataset.val; updateSim(btn.dataset.val); }));
+    updateSim(slider.value);
+    document.querySelectorAll(".faq-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const expanded = btn.getAttribute("aria-expanded") === "true";
+        const panel = document.getElementById(btn.getAttribute("aria-controls"));
+        btn.setAttribute("aria-expanded", String(!expanded));
+        if (panel) panel.hidden = expanded;
+      });
+    });
+  </script>
+</body>
+</html>

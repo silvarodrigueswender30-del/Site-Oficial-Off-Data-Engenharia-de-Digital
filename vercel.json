@@ -282,9 +282,35 @@
                     "value": "noindex, nofollow, noarchive"
                 }
             ]
+        },
+        {
+            "source": "/proposta/pousada-bambu-b5k8m",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
+        },
+        {
+            "source": "/proposta/pousada-bambu-b5k8m/",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow, noarchive"
+                }
+            ]
         }
     ],
     "rewrites": [
+        {
+            "source": "/proposta/pousada-bambu-b5k8m/",
+            "destination": "/proposta/pousada-bambu-b5k8m/index.html"
+        },
+        {
+            "source": "/proposta/pousada-bambu-b5k8m",
+            "destination": "/proposta/pousada-bambu-b5k8m/index.html"
+        },
         {
             "source": "/proposta/alpin-suite-w4m9k/",
             "destination": "/proposta/alpin-suite-w4m9k/index.html"
